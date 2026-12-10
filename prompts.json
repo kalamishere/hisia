@@ -3,7 +3,7 @@
  "city": "Belgrade",
  "iso": "RS",
  "note": "Prompts World Sound generates from, one per city; 'prompt' is the newest city's. Live now-playing is not here yet. Audio CC BY 4.0, hisia.live.",
- "published": "2026-11-16T21:06:02Z",
+ "published": "2026-12-10T12:48:40Z",
  "cities": [
   {
    "iso": "KE",
@@ -17,9 +17,9 @@
    "iso": "AE",
    "city": "Dubai",
    "country": "United Arab Emirates",
-   "genre_family": "Pop / Soundtrack / Tamil",
-   "prompt": "Mid-tempo Gulf-chart pop instrumental, 78 BPM, minor key, reggaeton-leaning drum groove, deep sub bass, trap hi-hat rolls, ornamented string and reed melody, cinematic and emotional, glossy modern mix, layered hand percussion, bass well forward and synth-led textures carrying the arrangement, romantic, energetic and deep",
-   "tracks": 12
+   "genre_family": "Pop",
+   "prompt": "Mid-tempo Gulf-chart pop instrumental, 115 BPM, minor key, reggaeton-leaning drum groove, deep sub bass, trap hi-hat rolls, ornamented string and reed melody, cinematic and emotional, glossy modern mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, joyful, energetic and romantic",
+   "tracks": 16
   },
   {
    "iso": "TZ",
@@ -49,9 +49,9 @@
    "iso": "UG",
    "city": "Kampala",
    "country": "Uganda",
-   "genre_family": "Afro-Beat / Afro-fusion / Afro-Pop / Afrobeats",
-   "prompt": "Ugandan afro-fusion instrumental, 123 BPM, major key, fast hand-drum and shaker patterns, bouncing bass, bright single-coil guitar riff, warm organ keys, up-tempo dance lilt, layered hand percussion, bass well forward and keyboard chords carrying the arrangement, romantic, deep and sunny",
-   "tracks": 12
+   "genre_family": "Afro-Beat / Afro-Pop / Afrobeats / Afro-fusion",
+   "prompt": "Ugandan afro-fusion instrumental, 133 BPM, major key, fast hand-drum and shaker patterns, bouncing bass, bright single-coil guitar riff, warm organ keys, up-tempo dance lilt, layered hand percussion, bass well forward and keyboard chords carrying the arrangement, romantic, deep and sunny",
+   "tracks": 16
   },
   {
    "iso": "ZA",
@@ -73,9 +73,9 @@
    "iso": "BR",
    "city": "Sao Paulo",
    "country": "Brazil",
-   "genre_family": "Pop / Brazilian Music / Soul & Funk",
-   "prompt": "Brazilian sertanejo and funk instrumental, 123 BPM, minor key, tight snare and tamborim groove, punchy kick, sliding bass, accordion-coloured keys and steel-string acoustic guitar, festive arena energy, a prominent kit, bass well forward and synth-led textures carrying the arrangement, energetic, romantic and joyful",
-   "tracks": 12
+   "genre_family": "",
+   "prompt": "Brazilian sertanejo and funk instrumental, 87 BPM, minor key, tight snare and tamborim groove, punchy kick, sliding bass, accordion-coloured keys and steel-string acoustic guitar, festive arena energy, a prominent kit, acoustic guitar and bass well forward carrying the arrangement, romantic, joyful and energetic",
+   "tracks": 16
   },
   {
    "iso": "KR",
@@ -89,17 +89,17 @@
    "iso": "MX",
    "city": "Mexico City",
    "country": "Mexico",
-   "genre_family": "Latin / Música Mexicana",
-   "prompt": "Mexican regional instrumental, norteno and corridos tumbados, 123 BPM, minor key, bajo sexto and nylon-string requinto lines, tuba and sousaphone bass walking under the beat, snare and tambora shuffle, accordion swells, close warm mix, a prominent kit, bass well forward and layered hand percussion carrying the arrangement, romantic, joyful and energetic",
-   "tracks": 12
+   "genre_family": "Música Mexicana",
+   "prompt": "Mexican regional instrumental, norteno and corridos tumbados, 129 BPM, major key, bajo sexto and nylon-string requinto lines, tuba and sousaphone bass walking under the beat, snare and tambora shuffle, accordion swells, close warm mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, romantic, energetic and joyful",
+   "tracks": 16
   },
   {
    "iso": "US",
    "city": "Los Angeles",
    "country": "United States",
-   "genre_family": "Hip-Hop / Rap",
-   "prompt": "US chart instrumental, country-pop with a hip-hop backbeat, 115 BPM, minor key, strummed acoustic guitar and slide electric, upright-feel bass, laid-back kit with rim clicks and finger snaps, warm piano pads, roomy radio mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, deep, joyful and romantic",
-   "tracks": 12
+   "genre_family": "Country",
+   "prompt": "US chart instrumental, country-pop with a hip-hop backbeat, 92 BPM, major key, strummed acoustic guitar and slide electric, upright-feel bass, laid-back kit with rim clicks and finger snaps, warm piano pads, roomy radio mix, a prominent kit, electric guitar and acoustic guitar carrying the arrangement, joyful, romantic and energetic",
+   "tracks": 16
   },
   {
    "iso": "IN",
@@ -145,9 +145,9 @@
    "iso": "CO",
    "city": "Bogota",
    "country": "Colombia",
-   "genre_family": "Música Mexicana / Pop Latino",
-   "prompt": "Colombian pop instrumental, 96 BPM, minor key, regional-Mexican-influenced groove with tuba-like bass, requinto guitar runs, accordion colour, soft percussion, sentimental mid-tempo sway, a prominent kit, bass well forward and layered hand percussion carrying the arrangement, romantic, joyful and energetic",
-   "tracks": 12
+   "genre_family": "Música Mexicana",
+   "prompt": "Colombian pop instrumental, 101 BPM, minor key, regional-Mexican-influenced groove with tuba-like bass, requinto guitar runs, accordion colour, soft percussion, sentimental mid-tempo sway, a prominent kit, bass well forward and synth-led textures carrying the arrangement, energetic, romantic and joyful",
+   "tracks": 16
   },
   {
    "iso": "PH",
@@ -201,9 +201,9 @@
    "iso": "TW",
    "city": "Taipei",
    "country": "Taiwan",
-   "genre_family": "Cantopop / HK-Pop / Pop / K-Pop / Soundtrack",
-   "prompt": "Mandopop and Taiwanese ballad-pop instrumental, with a K-pop crossover edge, 103 BPM, minor key, piano and warm string pad, clean electric guitar, round bass, crisp programmed kit, occasional bright synth stabs, polished ballad-into-chorus lift, glossy Mandopop mix, bass well forward, a prominent kit and synth-led textures carrying the arrangement, romantic, energetic and joyful",
-   "tracks": 12
+   "genre_family": "Cantopop / HK-Pop / K-Pop",
+   "prompt": "Mandopop and Taiwanese ballad-pop instrumental, with a K-pop crossover edge, 129 BPM, minor key, piano and warm string pad, clean electric guitar, round bass, crisp programmed kit, occasional bright synth stabs, polished ballad-into-chorus lift, glossy Mandopop mix, synth-led textures, bass well forward and a prominent kit carrying the arrangement, joyful, energetic and deep",
+   "tracks": 16
   },
   {
    "iso": "TR",
@@ -218,24 +218,24 @@
    "city": "Kuala Lumpur",
    "country": "Malaysia",
    "genre_family": "Pop",
-   "prompt": "Malay-language chart pop instrumental, with a dangdut-adjacent groove and a Western pop crossover, 126 BPM, major key, warm rounded bass, gently swung kick-and-snare, plucked acoustic guitar, soft keys, light hand percussion, easy mid-tempo sway, clean radio mix, a prominent kit, synth-led textures and bass well forward carrying the arrangement, joyful, energetic and romantic",
-   "tracks": 12
+   "prompt": "Malay-language chart pop instrumental, with a dangdut-adjacent groove and a Western pop crossover, 101 BPM, major key, warm rounded bass, gently swung kick-and-snare, plucked acoustic guitar, soft keys, light hand percussion, easy mid-tempo sway, clean radio mix, acoustic guitar, a prominent kit and piano carrying the arrangement, romantic, joyful and melodic",
+   "tracks": 16
   },
   {
    "iso": "DE",
    "city": "Berlin",
    "country": "Germany",
-   "genre_family": "Hip-Hop / Rap / Turkish Hip-Hop / Rap / Afro-Pop",
-   "prompt": "German-language rap chart instrumental, with an Afro-pop and Turkish-German crossover current, 96 BPM, minor key, deep 808 bass, trap-programmed hi-hats and snare, dark synth pads, plucked oud-adjacent melody line, warm percussion, moody urban-pop groove, glossy modern mix, bass well forward, a prominent kit and acoustic guitar carrying the arrangement, romantic, sunny and deep",
-   "tracks": 12
+   "genre_family": "",
+   "prompt": "German-language rap chart instrumental, with an Afro-pop and Turkish-German crossover current, 120 BPM, minor key, deep 808 bass, trap-programmed hi-hats and snare, dark synth pads, plucked oud-adjacent melody line, warm percussion, moody urban-pop groove, glossy modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, energetic, joyful and romantic",
+   "tracks": 16
   },
   {
    "iso": "FR",
    "city": "Paris",
    "country": "France",
-   "genre_family": "South African Hip-Hop / Rap / Hip Hop / Pop",
-   "prompt": "French-language rap and hip-hop chart instrumental, with an amapiano-adjacent South African crossover current, 129 BPM, minor key, deep sub bass, log-drum-adjacent low end, trap hi-hat rolls, dark piano and synth stabs, plucked guitar accents, moody urban-pop groove, glossy modern mix, synth-led textures, bass well forward and a prominent kit carrying the arrangement, energetic, romantic and joyful",
-   "tracks": 12
+   "genre_family": "",
+   "prompt": "French-language rap and hip-hop chart instrumental, with an amapiano-adjacent South African crossover current, 129 BPM, minor key, deep sub bass, log-drum-adjacent low end, trap hi-hat rolls, dark piano and synth stabs, plucked guitar accents, moody urban-pop groove, glossy modern mix, bass well forward, a prominent kit and synth-led textures carrying the arrangement, romantic, energetic and deep",
+   "tracks": 16
   },
   {
    "iso": "ES",
@@ -249,9 +249,9 @@
    "iso": "IT",
    "city": "Milan",
    "country": "Italy",
-   "genre_family": "Pop / Rap / Hip Hop / Hip-Hop / Rap",
-   "prompt": "Italian chart pop instrumental, with a hip-hop/rap crossover current, 134 BPM, minor key, bright synth-pop chords, punchy programmed kit, warm rounded bass, trap hi-hat accents, light guitar strum, glossy radio-pop lift, polished modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, energetic, romantic and joyful",
-   "tracks": 12
+   "genre_family": "",
+   "prompt": "Italian chart pop instrumental, with a hip-hop/rap crossover current, 126 BPM, major key, bright synth-pop chords, punchy programmed kit, warm rounded bass, trap hi-hat accents, light guitar strum, glossy radio-pop lift, polished modern mix, a prominent kit, bass well forward and electric guitar carrying the arrangement, romantic, energetic and tender",
+   "tracks": 16
   },
   {
    "iso": "NL",
@@ -273,9 +273,9 @@
    "iso": "SE",
    "city": "Stockholm",
    "country": "Sweden",
-   "genre_family": "Pop",
-   "prompt": "Swedish chart pop instrumental, mostly K-pop and other global chart hits, with a Swedish hip-hop/rap current, 129 BPM, major key, glossy Scandi-pop synths, deep 808 bass, trap hi-hat rolls, bright programmed kit, polished Scandi-pop lift, modern mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, energetic, joyful and romantic",
-   "tracks": 12
+   "genre_family": "",
+   "prompt": "Swedish chart pop instrumental, mostly K-pop and other global chart hits, with a Swedish hip-hop/rap current, 115 BPM, major key, glossy Scandi-pop synths, deep 808 bass, trap hi-hat rolls, bright programmed kit, polished Scandi-pop lift, modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, joyful, energetic and romantic",
+   "tracks": 16
   },
   {
    "iso": "SA",
@@ -305,17 +305,17 @@
    "iso": "SG",
    "city": "Singapore",
    "country": "Singapore",
-   "genre_family": "Pop / K-Pop",
-   "prompt": "Singapore chart pop instrumental, mostly K-pop and other global chart hits, with a Cantopop/HK-pop crossover current, 123 BPM, minor key, glossy programmed kit, bright synth hooks, punchy bass, light Cantopop string touches, big polished pop-chorus lift, a prominent kit, bass well forward and keyboard chords carrying the arrangement, joyful, energetic and romantic",
-   "tracks": 12
+   "genre_family": "",
+   "prompt": "Singapore chart pop instrumental, mostly K-pop and other global chart hits, with a Cantopop/HK-pop crossover current, 137 BPM, major key, glossy programmed kit, bright synth hooks, punchy bass, light Cantopop string touches, big polished pop-chorus lift, a prominent kit, bass well forward and synth-led textures carrying the arrangement, joyful, energetic and romantic",
+   "tracks": 16
   },
   {
    "iso": "HK",
    "city": "Hong Kong",
    "country": "Hong Kong",
-   "genre_family": "Asian Music / Cantopop / HK-Pop",
-   "prompt": "Cantopop chart instrumental, with a reggae and hip-hop crossover current, 82 BPM, major key, skanking reggae guitar and organ touch, warm rounded bass, punchy programmed kit, Cantopop synth strings, laid-back groove into a glossy pop lift, a prominent kit, piano and bass well forward carrying the arrangement, romantic, tender and emotional",
-   "tracks": 12
+   "genre_family": "",
+   "prompt": "Cantopop chart instrumental, with a reggae and hip-hop crossover current, 102 BPM, major key, skanking reggae guitar and organ touch, warm rounded bass, punchy programmed kit, Cantopop synth strings, laid-back groove into a glossy pop lift, electric guitar, a prominent kit and bass well forward carrying the arrangement, romantic, tender and energetic",
+   "tracks": 16
   },
   {
    "iso": "SN",
@@ -385,9 +385,9 @@
    "iso": "DO",
    "city": "Santo Domingo",
    "country": "Dominican Republic",
-   "genre_family": "Música tropical / Underground Rap",
-   "prompt": "Dominican chart instrumental, dembow-rooted with an underground-rap and Latin-tropical crossover current, 126 BPM, major key, dembow drum pattern, deep sub bass, bright synth stabs, tropical percussion accents, driving uptempo dembow groove, glossy modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, joyful, energetic and romantic",
-   "tracks": 12
+   "genre_family": "Música tropical",
+   "prompt": "Dominican chart instrumental, dembow-rooted with an underground-rap and Latin-tropical crossover current, 146 BPM, major key, dembow drum pattern, deep sub bass, bright synth stabs, tropical percussion accents, driving uptempo dembow groove, glossy modern mix, bass well forward, a prominent kit and synth-led textures carrying the arrangement, deep, romantic and joyful",
+   "tracks": 16
   },
   {
    "iso": "GR",
@@ -466,8 +466,8 @@
    "city": "Toronto",
    "country": "Canada",
    "genre_family": "",
-   "prompt": "Global chart-pop instrumental, K-pop-adjacent, for a Toronto own-hits chart with no distinct Canadian scene, 123 BPM, minor key, crisp programmed kit, deep synth bass, bright synth hooks, layered vocal-chop textures, glossy uptempo global-pop lift, radio-bright mix, a prominent kit, synth-led textures and bass well forward carrying the arrangement, energetic, joyful and romantic",
-   "tracks": 8
+   "prompt": "Global chart-pop instrumental, K-pop-adjacent, for a Toronto own-hits chart with no distinct Canadian scene, 130 BPM, major key, crisp programmed kit, deep synth bass, bright synth hooks, layered vocal-chop textures, glossy uptempo global-pop lift, radio-bright mix, synth-led textures, electric guitar and a prominent kit carrying the arrangement, joyful, melodic and energetic",
+   "tracks": 12
   },
   {
    "iso": "INMAA",

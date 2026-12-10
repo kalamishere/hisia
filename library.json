@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-16T15:11:41Z",
-  "chart_week": "2026-11-09",
+  "generated_at": "2026-12-10T12:46:43Z",
+  "chart_week": "2026-11-30",
   "version": "v6-measured",
   "recipe": "two-stage synthetic (E1+E3): text-only stage one from the region readout, then four a2a chunks from that gen at 0.42. No recording is ever an input.",
   "regions": {
@@ -59,47 +59,38 @@
       "country": "United Arab Emirates",
       "tz": "Asia/Dubai",
       "readout": {
-        "bpm": 78.3,
+        "bpm": 115.36,
         "mode": "minor",
-        "lufs": -13.01,
+        "lufs": -11.72,
         "instruments": [
-          "percussion",
+          "drums",
           "bass",
           "synthesizer"
         ],
         "moods": [
-          "love",
+          "happy",
           "energetic",
-          "deep"
+          "love"
         ],
-        "n_tracks": 3,
+        "n_tracks": 4,
         "excluded_tracks": [
-          "AE-2",
           "AE-3"
         ],
         "bpm_iqr": [
-          73.15,
-          88.84
+          100.33,
+          123.8
         ]
       },
       "genres_own": [
         [
           "Pop",
           1
-        ],
-        [
-          "Soundtrack",
-          1
-        ],
-        [
-          "Tamil",
-          1
         ]
       ],
       "heard": [],
-      "genre_family": "Pop / Soundtrack / Tamil",
-      "sa3_prompt": "Mid-tempo Gulf-chart pop instrumental, 78 BPM, minor key, reggaeton-leaning drum groove, deep sub bass, trap hi-hat rolls, ornamented string and reed melody, cinematic and emotional, glossy modern mix, layered hand percussion, bass well forward and synth-led textures carrying the arrangement, romantic, energetic and deep",
-      "suno_prompt": "[style: South-Asian film-pop meets Arabic urban pop, reggaeton/trap drum programming] [tempo: 78 BPM] [mood: romantic, energetic, deep] [instruments: sub bass, trap hats, percussion, synth, ornamented strings/reeds] [vocal: melismatic lead with microtonal ornament; a Hindi-pop hook or an Arabic rap verse both fit]"
+      "genre_family": "Pop",
+      "sa3_prompt": "Mid-tempo Gulf-chart pop instrumental, 115 BPM, minor key, reggaeton-leaning drum groove, deep sub bass, trap hi-hat rolls, ornamented string and reed melody, cinematic and emotional, glossy modern mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, joyful, energetic and romantic",
+      "suno_prompt": "[style: South-Asian film-pop meets Arabic urban pop, reggaeton/trap drum programming] [tempo: 115 BPM] [mood: joyful, energetic, romantic] [instruments: sub bass, trap hats, percussion, synth, ornamented strings/reeds] [vocal: melismatic lead with microtonal ornament; a Hindi-pop hook or an Arabic rap verse both fit]"
     },
     "TZ": {
       "city": "Dar es Salaam",
@@ -242,9 +233,9 @@
       "country": "Uganda",
       "tz": "Africa/Kampala",
       "readout": {
-        "bpm": 123.12,
+        "bpm": 132.51,
         "mode": "major",
-        "lufs": -11.84,
+        "lufs": -12.12,
         "instruments": [
           "percussion",
           "bass",
@@ -255,22 +246,16 @@
           "deep",
           "summer"
         ],
-        "n_tracks": 4,
-        "excluded_tracks": [
-          "UG-4"
-        ],
+        "n_tracks": 5,
+        "excluded_tracks": [],
         "bpm_iqr": [
-          115.98,
-          127.66
+          126.05,
+          136.0
         ]
       },
       "genres_own": [
         [
           "Afro-Beat",
-          1
-        ],
-        [
-          "Afro-fusion",
           1
         ],
         [
@@ -280,12 +265,16 @@
         [
           "Afrobeats",
           1
+        ],
+        [
+          "Afro-fusion",
+          1
         ]
       ],
       "heard": [],
-      "genre_family": "Afro-Beat / Afro-fusion / Afro-Pop / Afrobeats",
-      "sa3_prompt": "Ugandan afro-fusion instrumental, 123 BPM, major key, fast hand-drum and shaker patterns, bouncing bass, bright single-coil guitar riff, warm organ keys, up-tempo dance lilt, layered hand percussion, bass well forward and keyboard chords carrying the arrangement, romantic, deep and sunny",
-      "suno_prompt": "[style: Ugandan afro-fusion, afro-pop, kadongo-kamu-flavoured dance] [tempo: 123 BPM] [mood: romantic, deep, sunny] [instruments: hand drums, shakers, bouncing bass, bright guitar riff, organ keys] [vocal: male lead in Luganda with English lines, call-and-response chorus, crowd shouts]"
+      "genre_family": "Afro-Beat / Afro-Pop / Afrobeats / Afro-fusion",
+      "sa3_prompt": "Ugandan afro-fusion instrumental, 133 BPM, major key, fast hand-drum and shaker patterns, bouncing bass, bright single-coil guitar riff, warm organ keys, up-tempo dance lilt, layered hand percussion, bass well forward and keyboard chords carrying the arrangement, romantic, deep and sunny",
+      "suno_prompt": "[style: Ugandan afro-fusion, afro-pop, kadongo-kamu-flavoured dance] [tempo: 133 BPM] [mood: romantic, deep, sunny] [instruments: hand drums, shakers, bouncing bass, bright guitar riff, organ keys] [vocal: male lead in Luganda with English lines, call-and-response chorus, crowd shouts]"
     },
     "ZA": {
       "city": "Johannesburg",
@@ -378,49 +367,35 @@
       "country": "Brazil",
       "tz": "America/Sao_Paulo",
       "readout": {
-        "bpm": 123.05,
+        "bpm": 87.32,
         "mode": "minor",
-        "lufs": -10.69,
+        "lufs": -12.07,
         "instruments": [
           "drums",
-          "bass",
-          "synthesizer"
+          "guitar",
+          "bass"
         ],
         "moods": [
-          "energetic",
           "love",
-          "happy"
+          "happy",
+          "energetic"
         ],
-        "n_tracks": 3,
+        "n_tracks": 4,
         "excluded_tracks": [
-          "BR-3",
-          "BR-4"
+          "BR-5"
         ],
         "bpm_iqr": [
-          104.59,
-          137.52
+          74.41,
+          97.98
         ]
       },
-      "genres_own": [
-        [
-          "Pop",
-          1
-        ],
-        [
-          "Brazilian Music",
-          1
-        ],
-        [
-          "Soul",
-          1
-        ]
-      ],
+      "genres_own": [],
       "heard": [
         "riq tambourine"
       ],
-      "genre_family": "Pop / Brazilian Music / Soul & Funk",
-      "sa3_prompt": "Brazilian sertanejo and funk instrumental, 123 BPM, minor key, tight snare and tamborim groove, punchy kick, sliding bass, accordion-coloured keys and steel-string acoustic guitar, festive arena energy, a prominent kit, bass well forward and synth-led textures carrying the arrangement, energetic, romantic and joyful",
-      "suno_prompt": "[style: sertanejo universitario meets funk paulista] [tempo: 123 BPM] [mood: energetic, romantic, joyful] [instruments: tamborim and snare, punchy kick, sliding bass, accordion-coloured keys, steel-string acoustic guitar] [vocal: male duet in Brazilian Portuguese, singalong chorus]"
+      "genre_family": "",
+      "sa3_prompt": "Brazilian sertanejo and funk instrumental, 87 BPM, minor key, tight snare and tamborim groove, punchy kick, sliding bass, accordion-coloured keys and steel-string acoustic guitar, festive arena energy, a prominent kit, acoustic guitar and bass well forward carrying the arrangement, romantic, joyful and energetic",
+      "suno_prompt": "[style: sertanejo universitario meets funk paulista] [tempo: 87 BPM] [mood: romantic, joyful, energetic] [instruments: tamborim and snare, punchy kick, sliding bass, accordion-coloured keys, steel-string acoustic guitar] [vocal: male duet in Brazilian Portuguese, singalong chorus]"
     },
     "KR": {
       "city": "Seoul",
@@ -471,36 +446,29 @@
       "country": "Mexico",
       "tz": "America/Mexico_City",
       "readout": {
-        "bpm": 123.05,
-        "mode": "minor",
-        "lufs": -12.53,
+        "bpm": 129.2,
+        "mode": "major",
+        "lufs": -12.42,
         "instruments": [
           "drums",
           "bass",
-          "percussion"
+          "synthesizer"
         ],
         "moods": [
           "love",
-          "happy",
-          "energetic"
+          "energetic",
+          "happy"
         ],
-        "n_tracks": 3,
-        "excluded_tracks": [
-          "MX-1",
-          "MX-2"
-        ],
+        "n_tracks": 5,
+        "excluded_tracks": [],
         "bpm_iqr": [
-          109.38,
-          126.12
+          112.35,
+          136.0
         ]
       },
       "genres_own": [
         [
           "Música Mexicana",
-          2
-        ],
-        [
-          "Latin",
           1
         ]
       ],
@@ -508,45 +476,49 @@
         "timbales",
         "bajo sexto"
       ],
-      "genre_family": "Latin / Música Mexicana",
-      "sa3_prompt": "Mexican regional instrumental, norteno and corridos tumbados, 123 BPM, minor key, bajo sexto and nylon-string requinto lines, tuba and sousaphone bass walking under the beat, snare and tambora shuffle, accordion swells, close warm mix, a prominent kit, bass well forward and layered hand percussion carrying the arrangement, romantic, joyful and energetic",
-      "suno_prompt": "[style: musica mexicana - norteno-banda ballad crossed with corridos tumbados] [tempo: 123 BPM] [mood: romantic, joyful, energetic] [instruments: bajo sexto, nylon-string requinto, tuba bass, tambora and snare shuffle, accordion] [vocal: male lead in Spanish, plain-spoken verse into a wide two-part harmony chorus]"
+      "genre_family": "Música Mexicana",
+      "sa3_prompt": "Mexican regional instrumental, norteno and corridos tumbados, 129 BPM, major key, bajo sexto and nylon-string requinto lines, tuba and sousaphone bass walking under the beat, snare and tambora shuffle, accordion swells, close warm mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, romantic, energetic and joyful",
+      "suno_prompt": "[style: musica mexicana - norteno-banda ballad crossed with corridos tumbados] [tempo: 129 BPM] [mood: romantic, energetic, joyful] [instruments: bajo sexto, nylon-string requinto, tuba bass, tambora and snare shuffle, accordion] [vocal: male lead in Spanish, plain-spoken verse into a wide two-part harmony chorus]"
     },
     "US": {
       "city": "Los Angeles",
       "country": "United States",
       "tz": "America/Los_Angeles",
       "readout": {
-        "bpm": 114.84,
-        "mode": "minor",
-        "lufs": -11.8,
+        "bpm": 91.57,
+        "mode": "major",
+        "lufs": -14.2,
         "instruments": [
           "drums",
-          "bass",
-          "synthesizer"
+          "electricguitar",
+          "acousticguitar"
         ],
         "moods": [
-          "deep",
           "happy",
-          "love"
+          "love",
+          "energetic"
         ],
-        "n_tracks": 5,
-        "excluded_tracks": [],
+        "n_tracks": 2,
+        "excluded_tracks": [
+          "US-1",
+          "US-3",
+          "US-4"
+        ],
         "bpm_iqr": [
-          112.35,
-          120.18
+          81.18,
+          101.96
         ]
       },
       "genres_own": [
         [
-          "Hip-Hop",
+          "Country",
           1
         ]
       ],
       "heard": [],
-      "genre_family": "Hip-Hop / Rap",
-      "sa3_prompt": "US chart instrumental, country-pop with a hip-hop backbeat, 115 BPM, minor key, strummed acoustic guitar and slide electric, upright-feel bass, laid-back kit with rim clicks and finger snaps, warm piano pads, roomy radio mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, deep, joyful and romantic",
-      "suno_prompt": "[style: contemporary country-pop meeting melodic hip-hop] [tempo: 115 BPM] [mood: deep, joyful, romantic] [instruments: strummed acoustic guitar, slide electric, warm bass, laid-back kit with snaps, piano pads] [vocal: mixed male and female lead in English, conversational verse, big singalong chorus]"
+      "genre_family": "Country",
+      "sa3_prompt": "US chart instrumental, country-pop with a hip-hop backbeat, 92 BPM, major key, strummed acoustic guitar and slide electric, upright-feel bass, laid-back kit with rim clicks and finger snaps, warm piano pads, roomy radio mix, a prominent kit, electric guitar and acoustic guitar carrying the arrangement, joyful, romantic and energetic",
+      "suno_prompt": "[style: contemporary country-pop meeting melodic hip-hop] [tempo: 92 BPM] [mood: joyful, romantic, energetic] [instruments: strummed acoustic guitar, slide electric, warm bass, laid-back kit with snaps, piano pads] [vocal: mixed male and female lead in English, conversational verse, big singalong chorus]"
     },
     "IN": {
       "city": "Mumbai",
@@ -763,43 +735,36 @@
       "country": "Colombia",
       "tz": "America/Bogota",
       "readout": {
-        "bpm": 95.7,
+        "bpm": 101.33,
         "mode": "minor",
         "lufs": -12.53,
         "instruments": [
           "drums",
           "bass",
-          "percussion"
+          "synthesizer"
         ],
         "moods": [
+          "energetic",
           "love",
-          "happy",
-          "energetic"
+          "happy"
         ],
-        "n_tracks": 3,
-        "excluded_tracks": [
-          "CO-1",
-          "CO-3"
-        ],
+        "n_tracks": 5,
+        "excluded_tracks": [],
         "bpm_iqr": [
-          85.3,
-          105.27
+          95.7,
+          103.36
         ]
       },
       "genres_own": [
         [
           "Música Mexicana",
-          2
-        ],
-        [
-          "Pop Latino",
           1
         ]
       ],
       "heard": [],
-      "genre_family": "Música Mexicana / Pop Latino",
-      "sa3_prompt": "Colombian pop instrumental, 96 BPM, minor key, regional-Mexican-influenced groove with tuba-like bass, requinto guitar runs, accordion colour, soft percussion, sentimental mid-tempo sway, a prominent kit, bass well forward and layered hand percussion carrying the arrangement, romantic, joyful and energetic",
-      "suno_prompt": "[style: musica mexicana as heard in Colombia, pop latino, reggaeton undertow] [tempo: 96 BPM] [mood: romantic, joyful, energetic] [instruments: bass, requinto guitar, accordion, soft percussion, pads] [vocal: male lead in Spanish, heartfelt delivery, harmonised chorus]"
+      "genre_family": "Música Mexicana",
+      "sa3_prompt": "Colombian pop instrumental, 101 BPM, minor key, regional-Mexican-influenced groove with tuba-like bass, requinto guitar runs, accordion colour, soft percussion, sentimental mid-tempo sway, a prominent kit, bass well forward and synth-led textures carrying the arrangement, energetic, romantic and joyful",
+      "suno_prompt": "[style: musica mexicana as heard in Colombia, pop latino, reggaeton undertow] [tempo: 101 BPM] [mood: energetic, romantic, joyful] [instruments: bass, requinto guitar, accordion, soft percussion, pads] [vocal: male lead in Spanish, heartfelt delivery, harmonised chorus]"
     },
     "PH": {
       "city": "Manila",
@@ -1066,48 +1031,43 @@
       "country": "Taiwan",
       "tz": "Asia/Taipei",
       "readout": {
-        "bpm": 103.36,
+        "bpm": 129.2,
         "mode": "minor",
         "lufs": -12.53,
         "instruments": [
+          "synthesizer",
           "bass",
-          "drums",
-          "synthesizer"
+          "drums"
         ],
         "moods": [
-          "love",
+          "happy",
           "energetic",
-          "happy"
+          "deep"
         ],
-        "n_tracks": 5,
-        "excluded_tracks": [],
+        "n_tracks": 3,
+        "excluded_tracks": [
+          "TW-1",
+          "TW-4"
+        ],
         "bpm_iqr": [
-          74.9,
-          123.05
+          126.12,
+          132.6
         ]
       },
       "genres_own": [
-        [
-          "K-Pop",
-          2
-        ],
         [
           "Cantopop/HK-Pop",
           1
         ],
         [
-          "Pop",
-          1
-        ],
-        [
-          "Soundtrack",
+          "K-Pop",
           1
         ]
       ],
       "heard": [],
-      "genre_family": "Cantopop / HK-Pop / Pop / K-Pop / Soundtrack",
-      "sa3_prompt": "Mandopop and Taiwanese ballad-pop instrumental, with a K-pop crossover edge, 103 BPM, minor key, piano and warm string pad, clean electric guitar, round bass, crisp programmed kit, occasional bright synth stabs, polished ballad-into-chorus lift, glossy Mandopop mix, bass well forward, a prominent kit and synth-led textures carrying the arrangement, romantic, energetic and joyful",
-      "suno_prompt": "[style: Mandopop, Taiwanese ballad-pop, K-pop crossover sheen] [tempo: 103 BPM] [mood: romantic, energetic, joyful] [instruments: piano, string pad, electric guitar, round bass, programmed kit, synth stabs] [vocal: tender lead vocal in Mandarin, delicate verse opening into a soaring sung chorus]"
+      "genre_family": "Cantopop / HK-Pop / K-Pop",
+      "sa3_prompt": "Mandopop and Taiwanese ballad-pop instrumental, with a K-pop crossover edge, 129 BPM, minor key, piano and warm string pad, clean electric guitar, round bass, crisp programmed kit, occasional bright synth stabs, polished ballad-into-chorus lift, glossy Mandopop mix, synth-led textures, bass well forward and a prominent kit carrying the arrangement, joyful, energetic and deep",
+      "suno_prompt": "[style: Mandopop, Taiwanese ballad-pop, K-pop crossover sheen] [tempo: 129 BPM] [mood: joyful, energetic, deep] [instruments: piano, string pad, electric guitar, round bass, programmed kit, synth stabs] [vocal: tender lead vocal in Mandarin, delicate verse opening into a soaring sung chorus]"
     },
     "TR": {
       "city": "Istanbul",
@@ -1158,85 +1118,67 @@
       "country": "Malaysia",
       "tz": "Asia/Kuala_Lumpur",
       "readout": {
-        "bpm": 126.12,
+        "bpm": 101.33,
         "mode": "major",
-        "lufs": -12.43,
+        "lufs": -13.01,
         "instruments": [
+          "guitar",
           "drums",
-          "synthesizer",
-          "bass"
+          "piano"
         ],
         "moods": [
+          "love",
           "happy",
-          "energetic",
-          "love"
+          "melodic"
         ],
-        "n_tracks": 4,
-        "excluded_tracks": [
-          "MY-5"
-        ],
+        "n_tracks": 5,
+        "excluded_tracks": [],
         "bpm_iqr": [
-          117.62,
-          130.03
+          86.13,
+          109.96
         ]
       },
       "genres_own": [
         [
           "Pop",
-          4
+          2
         ]
       ],
       "heard": [],
       "genre_family": "Pop",
-      "sa3_prompt": "Malay-language chart pop instrumental, with a dangdut-adjacent groove and a Western pop crossover, 126 BPM, major key, warm rounded bass, gently swung kick-and-snare, plucked acoustic guitar, soft keys, light hand percussion, easy mid-tempo sway, clean radio mix, a prominent kit, synth-led textures and bass well forward carrying the arrangement, joyful, energetic and romantic",
-      "suno_prompt": "[style: Malay pop, dangdut-adjacent groove, contemporary pop crossover] [tempo: 126 BPM] [mood: joyful, energetic, romantic] [instruments: rounded bass, swung kit, acoustic guitar, soft keys, hand percussion] [vocal: warm lead vocal in Bahasa Melayu, conversational verse into a gentle sung hook]"
+      "sa3_prompt": "Malay-language chart pop instrumental, with a dangdut-adjacent groove and a Western pop crossover, 101 BPM, major key, warm rounded bass, gently swung kick-and-snare, plucked acoustic guitar, soft keys, light hand percussion, easy mid-tempo sway, clean radio mix, acoustic guitar, a prominent kit and piano carrying the arrangement, romantic, joyful and melodic",
+      "suno_prompt": "[style: Malay pop, dangdut-adjacent groove, contemporary pop crossover] [tempo: 101 BPM] [mood: romantic, joyful, melodic] [instruments: rounded bass, swung kit, acoustic guitar, soft keys, hand percussion] [vocal: warm lead vocal in Bahasa Melayu, conversational verse into a gentle sung hook]"
     },
     "DE": {
       "city": "Berlin",
       "country": "Germany",
       "tz": "Europe/Berlin",
       "readout": {
-        "bpm": 95.7,
+        "bpm": 120.19,
         "mode": "minor",
-        "lufs": -13.29,
+        "lufs": -13.69,
         "instruments": [
-          "bass",
+          "synthesizer",
           "drums",
-          "guitar"
+          "bass"
         ],
         "moods": [
-          "love",
-          "summer",
-          "deep"
+          "energetic",
+          "happy",
+          "love"
         ],
-        "n_tracks": 3,
-        "excluded_tracks": [
-          "DE-1",
-          "DE-2"
-        ],
+        "n_tracks": 5,
+        "excluded_tracks": [],
         "bpm_iqr": [
-          94.83,
-          104.02
+          114.84,
+          126.05
         ]
       },
-      "genres_own": [
-        [
-          "Hip-Hop",
-          1
-        ],
-        [
-          "Turkish Hip-Hop/Rap",
-          1
-        ],
-        [
-          "Afro-Pop",
-          1
-        ]
-      ],
+      "genres_own": [],
       "heard": [],
-      "genre_family": "Hip-Hop / Rap / Turkish Hip-Hop / Rap / Afro-Pop",
-      "sa3_prompt": "German-language rap chart instrumental, with an Afro-pop and Turkish-German crossover current, 96 BPM, minor key, deep 808 bass, trap-programmed hi-hats and snare, dark synth pads, plucked oud-adjacent melody line, warm percussion, moody urban-pop groove, glossy modern mix, bass well forward, a prominent kit and acoustic guitar carrying the arrangement, romantic, sunny and deep",
-      "suno_prompt": "[style: German hip-hop/rap, Afro-pop crossover, Turkish-German rap colour] [tempo: 96 BPM] [mood: romantic, sunny, deep] [instruments: 808 bass, trap drums, synth pads, plucked melody line, percussion] [vocal: male lead rapping in German, half-sung hook, an occasional Turkish phrase]"
+      "genre_family": "",
+      "sa3_prompt": "German-language rap chart instrumental, with an Afro-pop and Turkish-German crossover current, 120 BPM, minor key, deep 808 bass, trap-programmed hi-hats and snare, dark synth pads, plucked oud-adjacent melody line, warm percussion, moody urban-pop groove, glossy modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, energetic, joyful and romantic",
+      "suno_prompt": "[style: German hip-hop/rap, Afro-pop crossover, Turkish-German rap colour] [tempo: 120 BPM] [mood: energetic, joyful, romantic] [instruments: 808 bass, trap drums, synth pads, plucked melody line, percussion] [vocal: male lead rapping in German, half-sung hook, an occasional Turkish phrase]"
     },
     "FR": {
       "city": "Paris",
@@ -1245,44 +1187,32 @@
       "readout": {
         "bpm": 129.2,
         "mode": "minor",
-        "lufs": -14.76,
+        "lufs": -15.39,
         "instruments": [
-          "synthesizer",
           "bass",
-          "drums"
+          "drums",
+          "synthesizer"
         ],
         "moods": [
-          "energetic",
           "love",
-          "happy"
+          "energetic",
+          "deep"
         ],
-        "n_tracks": 4,
+        "n_tracks": 3,
         "excluded_tracks": [
-          "FR-1"
+          "FR-4",
+          "FR-5"
         ],
         "bpm_iqr": [
-          126.95,
-          130.03
+          127.62,
+          129.2
         ]
       },
-      "genres_own": [
-        [
-          "South African Hip-Hop",
-          2
-        ],
-        [
-          "Hip-Hop",
-          1
-        ],
-        [
-          "Pop",
-          1
-        ]
-      ],
+      "genres_own": [],
       "heard": [],
-      "genre_family": "South African Hip-Hop / Rap / Hip Hop / Pop",
-      "sa3_prompt": "French-language rap and hip-hop chart instrumental, with an amapiano-adjacent South African crossover current, 129 BPM, minor key, deep sub bass, log-drum-adjacent low end, trap hi-hat rolls, dark piano and synth stabs, plucked guitar accents, moody urban-pop groove, glossy modern mix, synth-led textures, bass well forward and a prominent kit carrying the arrangement, energetic, romantic and joyful",
-      "suno_prompt": "[style: French rap, hip-hop, amapiano-adjacent crossover colour] [tempo: 129 BPM] [mood: energetic, romantic, joyful] [instruments: sub bass, trap drums, piano/synth stabs, plucked guitar] [vocal: male lead rapping in French, half-sung hook]"
+      "genre_family": "",
+      "sa3_prompt": "French-language rap and hip-hop chart instrumental, with an amapiano-adjacent South African crossover current, 129 BPM, minor key, deep sub bass, log-drum-adjacent low end, trap hi-hat rolls, dark piano and synth stabs, plucked guitar accents, moody urban-pop groove, glossy modern mix, bass well forward, a prominent kit and synth-led textures carrying the arrangement, romantic, energetic and deep",
+      "suno_prompt": "[style: French rap, hip-hop, amapiano-adjacent crossover colour] [tempo: 129 BPM] [mood: romantic, energetic, deep] [instruments: sub bass, trap drums, piano/synth stabs, plucked guitar] [vocal: male lead rapping in French, half-sung hook]"
     },
     "ES": {
       "city": "Madrid",
@@ -1336,42 +1266,34 @@
       "country": "Italy",
       "tz": "Europe/Rome",
       "readout": {
-        "bpm": 134.44,
-        "mode": "minor",
-        "lufs": -9.55,
+        "bpm": 126.05,
+        "mode": "major",
+        "lufs": -10.89,
         "instruments": [
-          "synthesizer",
           "drums",
-          "bass"
+          "bass",
+          "electricguitar"
         ],
         "moods": [
-          "energetic",
           "love",
-          "happy"
+          "energetic",
+          "ballad"
         ],
-        "n_tracks": 4,
+        "n_tracks": 3,
         "excluded_tracks": [
-          "IT-2"
+          "IT-1",
+          "IT-4"
         ],
         "bpm_iqr": [
-          129.2,
-          141.67
+          111.78,
+          132.86
         ]
       },
-      "genres_own": [
-        [
-          "Hip-Hop",
-          3
-        ],
-        [
-          "Pop",
-          1
-        ]
-      ],
+      "genres_own": [],
       "heard": [],
-      "genre_family": "Pop / Rap / Hip Hop / Hip-Hop / Rap",
-      "sa3_prompt": "Italian chart pop instrumental, with a hip-hop/rap crossover current, 134 BPM, minor key, bright synth-pop chords, punchy programmed kit, warm rounded bass, trap hi-hat accents, light guitar strum, glossy radio-pop lift, polished modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, energetic, romantic and joyful",
-      "suno_prompt": "[style: Italian pop, Italian hip-hop/rap crossover] [tempo: 134 BPM] [mood: energetic, romantic, joyful] [instruments: synth chords, programmed kit, bass, trap hats, guitar] [vocal: Italian-language lead, sung verse opening into a rapped or half-sung hook]"
+      "genre_family": "",
+      "sa3_prompt": "Italian chart pop instrumental, with a hip-hop/rap crossover current, 126 BPM, major key, bright synth-pop chords, punchy programmed kit, warm rounded bass, trap hi-hat accents, light guitar strum, glossy radio-pop lift, polished modern mix, a prominent kit, bass well forward and electric guitar carrying the arrangement, romantic, energetic and tender",
+      "suno_prompt": "[style: Italian pop, Italian hip-hop/rap crossover] [tempo: 126 BPM] [mood: romantic, energetic, tender] [instruments: synth chords, programmed kit, bass, trap hats, guitar] [vocal: Italian-language lead, sung verse opening into a rapped or half-sung hook]"
     },
     "NL": {
       "city": "Amsterdam",
@@ -1468,36 +1390,31 @@
       "country": "Sweden",
       "tz": "Europe/Stockholm",
       "readout": {
-        "bpm": 129.2,
+        "bpm": 114.84,
         "mode": "major",
-        "lufs": -11.83,
+        "lufs": -13.69,
         "instruments": [
+          "synthesizer",
           "drums",
-          "bass",
-          "synthesizer"
+          "bass"
         ],
         "moods": [
-          "energetic",
           "happy",
+          "energetic",
           "love"
         ],
         "n_tracks": 5,
         "excluded_tracks": [],
         "bpm_iqr": [
-          123.05,
-          152.0
+          107.67,
+          126.05
         ]
       },
-      "genres_own": [
-        [
-          "Pop",
-          1
-        ]
-      ],
+      "genres_own": [],
       "heard": [],
-      "genre_family": "Pop",
-      "sa3_prompt": "Swedish chart pop instrumental, mostly K-pop and other global chart hits, with a Swedish hip-hop/rap current, 129 BPM, major key, glossy Scandi-pop synths, deep 808 bass, trap hi-hat rolls, bright programmed kit, polished Scandi-pop lift, modern mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, energetic, joyful and romantic",
-      "suno_prompt": "[style: Swedish chart pop, K-pop/global crossover, Swedish hip-hop/rap] [tempo: 129 BPM] [mood: energetic, joyful, romantic] [instruments: synths, 808 bass, trap hats, programmed kit] [vocal: Swedish-language lead, rapped verse into a sung pop hook]"
+      "genre_family": "",
+      "sa3_prompt": "Swedish chart pop instrumental, mostly K-pop and other global chart hits, with a Swedish hip-hop/rap current, 115 BPM, major key, glossy Scandi-pop synths, deep 808 bass, trap hi-hat rolls, bright programmed kit, polished Scandi-pop lift, modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, joyful, energetic and romantic",
+      "suno_prompt": "[style: Swedish chart pop, K-pop/global crossover, Swedish hip-hop/rap] [tempo: 115 BPM] [mood: joyful, energetic, romantic] [instruments: synths, 808 bass, trap hats, programmed kit] [vocal: Swedish-language lead, rapped verse into a sung pop hook]"
     },
     "SA": {
       "city": "Riyadh",
@@ -1636,84 +1553,68 @@
       "country": "Singapore",
       "tz": "Asia/Singapore",
       "readout": {
-        "bpm": 123.05,
-        "mode": "minor",
-        "lufs": -11.98,
+        "bpm": 136.85,
+        "mode": "major",
+        "lufs": -13.71,
         "instruments": [
           "drums",
           "bass",
-          "keyboard"
+          "synthesizer"
         ],
         "moods": [
           "happy",
           "energetic",
           "love"
         ],
-        "n_tracks": 4,
+        "n_tracks": 2,
         "excluded_tracks": [
-          "SG-1"
+          "SG-2",
+          "SG-3",
+          "SG-4"
         ],
         "bpm_iqr": [
-          118.13,
-          129.74
+          131.45,
+          142.26
         ]
       },
-      "genres_own": [
-        [
-          "Pop",
-          2
-        ],
-        [
-          "K-Pop",
-          2
-        ]
-      ],
+      "genres_own": [],
       "heard": [],
-      "genre_family": "Pop / K-Pop",
-      "sa3_prompt": "Singapore chart pop instrumental, mostly K-pop and other global chart hits, with a Cantopop/HK-pop crossover current, 123 BPM, minor key, glossy programmed kit, bright synth hooks, punchy bass, light Cantopop string touches, big polished pop-chorus lift, a prominent kit, bass well forward and keyboard chords carrying the arrangement, joyful, energetic and romantic",
-      "suno_prompt": "[style: Singapore chart pop, K-pop/global crossover, Cantopop/HK-pop] [tempo: 123 BPM] [mood: joyful, energetic, romantic] [instruments: programmed kit, synth hooks, bass, strings] [vocal: Mandarin or English lead vocal, bright unison pop hook]"
+      "genre_family": "",
+      "sa3_prompt": "Singapore chart pop instrumental, mostly K-pop and other global chart hits, with a Cantopop/HK-pop crossover current, 137 BPM, major key, glossy programmed kit, bright synth hooks, punchy bass, light Cantopop string touches, big polished pop-chorus lift, a prominent kit, bass well forward and synth-led textures carrying the arrangement, joyful, energetic and romantic",
+      "suno_prompt": "[style: Singapore chart pop, K-pop/global crossover, Cantopop/HK-pop] [tempo: 137 BPM] [mood: joyful, energetic, romantic] [instruments: programmed kit, synth hooks, bass, strings] [vocal: Mandarin or English lead vocal, bright unison pop hook]"
     },
     "HK": {
       "city": "Hong Kong",
       "country": "Hong Kong",
       "tz": "Asia/Hong_Kong",
       "readout": {
-        "bpm": 82.0,
+        "bpm": 101.51,
         "mode": "major",
-        "lufs": -13.36,
+        "lufs": -15.15,
         "instruments": [
+          "electricguitar",
           "drums",
-          "piano",
           "bass"
         ],
         "moods": [
           "love",
           "ballad",
-          "emotional"
+          "energetic"
         ],
         "n_tracks": 4,
         "excluded_tracks": [
-          "HK-3"
+          "HK-4"
         ],
         "bpm_iqr": [
-          74.63,
-          96.88
+          72.83,
+          130.9
         ]
       },
-      "genres_own": [
-        [
-          "Asian Music",
-          3
-        ],
-        [
-          "Cantopop/HK-Pop",
-          1
-        ]
-      ],
+      "genres_own": [],
       "heard": [],
-      "genre_family": "Asian Music / Cantopop / HK-Pop",
-      "sa3_prompt": "Cantopop chart instrumental, with a reggae and hip-hop crossover current, 82 BPM, major key, skanking reggae guitar and organ touch, warm rounded bass, punchy programmed kit, Cantopop synth strings, laid-back groove into a glossy pop lift, a prominent kit, piano and bass well forward carrying the arrangement, romantic, tender and emotional",
-      "suno_prompt": "[style: Cantopop, reggae crossover, Hong Kong hip-hop touch] [tempo: 82 BPM] [mood: romantic, tender, emotional] [instruments: reggae guitar/organ, bass, programmed kit, synth strings] [vocal: Cantonese lead vocal, laid-back verse into a sung pop hook]"
+      "genre_family": "",
+      "sa3_prompt": "Cantopop chart instrumental, with a reggae and hip-hop crossover current, 102 BPM, major key, skanking reggae guitar and organ touch, warm rounded bass, punchy programmed kit, Cantopop synth strings, laid-back groove into a glossy pop lift, electric guitar, a prominent kit and bass well forward carrying the arrangement, romantic, tender and energetic",
+      "suno_prompt": "[style: Cantopop, reggae crossover, Hong Kong hip-hop touch] [tempo: 102 BPM] [mood: romantic, tender, energetic] [instruments: reggae guitar/organ, bass, programmed kit, synth strings] [vocal: Cantonese lead vocal, laid-back verse into a sung pop hook]"
     },
     "SN": {
       "city": "Dakar",
@@ -2076,40 +1977,38 @@
       "country": "Dominican Republic",
       "tz": "America/Santo_Domingo",
       "readout": {
-        "bpm": 126.05,
+        "bpm": 146.31,
         "mode": "major",
-        "lufs": -11.93,
+        "lufs": -14.17,
         "instruments": [
-          "synthesizer",
+          "bass",
           "drums",
-          "bass"
+          "synthesizer"
         ],
         "moods": [
-          "happy",
-          "energetic",
-          "love"
+          "deep",
+          "love",
+          "happy"
         ],
-        "n_tracks": 5,
-        "excluded_tracks": [],
+        "n_tracks": 4,
+        "excluded_tracks": [
+          "DO-2"
+        ],
         "bpm_iqr": [
-          123.05,
-          132.51
+          133.51,
+          160.52
         ]
       },
       "genres_own": [
         [
           "Música tropical",
-          3
-        ],
-        [
-          "Underground Rap",
           1
         ]
       ],
       "heard": [],
-      "genre_family": "Música tropical / Underground Rap",
-      "sa3_prompt": "Dominican chart instrumental, dembow-rooted with an underground-rap and Latin-tropical crossover current, 126 BPM, major key, dembow drum pattern, deep sub bass, bright synth stabs, tropical percussion accents, driving uptempo dembow groove, glossy modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, joyful, energetic and romantic",
-      "suno_prompt": "[style: Dominican dembow, underground rap, Latin tropical crossover] [tempo: 126 BPM] [mood: joyful, energetic, romantic] [instruments: dembow drums, sub bass, synth stabs, percussion] [vocal: Spanish-language lead, rapped verse into a sung dembow hook]"
+      "genre_family": "Música tropical",
+      "sa3_prompt": "Dominican chart instrumental, dembow-rooted with an underground-rap and Latin-tropical crossover current, 146 BPM, major key, dembow drum pattern, deep sub bass, bright synth stabs, tropical percussion accents, driving uptempo dembow groove, glossy modern mix, bass well forward, a prominent kit and synth-led textures carrying the arrangement, deep, romantic and joyful",
+      "suno_prompt": "[style: Dominican dembow, underground rap, Latin tropical crossover] [tempo: 146 BPM] [mood: deep, romantic, joyful] [instruments: dembow drums, sub bass, synth stabs, percussion] [vocal: Spanish-language lead, rapped verse into a sung dembow hook]"
     },
     "GR": {
       "city": "Athens",
@@ -2507,31 +2406,35 @@
       "country": "Canada",
       "tz": "America/Toronto",
       "readout": {
-        "bpm": 123.05,
-        "mode": "minor",
-        "lufs": -11.8,
+        "bpm": 129.84,
+        "mode": "major",
+        "lufs": -17.18,
         "instruments": [
-          "drums",
           "synthesizer",
-          "bass"
+          "electricguitar",
+          "drums"
         ],
         "moods": [
-          "energetic",
           "happy",
-          "love"
+          "melodic",
+          "energetic"
         ],
-        "n_tracks": 5,
-        "excluded_tracks": [],
+        "n_tracks": 2,
+        "excluded_tracks": [
+          "CA-1",
+          "CA-3",
+          "CA-4"
+        ],
         "bpm_iqr": [
-          114.84,
-          129.2
+          118.75,
+          140.92
         ]
       },
       "genres_own": [],
       "heard": [],
       "genre_family": "",
-      "sa3_prompt": "Global chart-pop instrumental, K-pop-adjacent, for a Toronto own-hits chart with no distinct Canadian scene, 123 BPM, minor key, crisp programmed kit, deep synth bass, bright synth hooks, layered vocal-chop textures, glossy uptempo global-pop lift, radio-bright mix, a prominent kit, synth-led textures and bass well forward carrying the arrangement, energetic, joyful and romantic",
-      "suno_prompt": "[style: worldwide chart pop, K-pop-adjacent production sheen] [tempo: 123 BPM] [mood: energetic, joyful, romantic] [instruments: programmed kit, synth bass, synth hooks, vocal-chop textures] [vocal: confident lead vocal, bright unison hook, layered group harmonies]"
+      "sa3_prompt": "Global chart-pop instrumental, K-pop-adjacent, for a Toronto own-hits chart with no distinct Canadian scene, 130 BPM, major key, crisp programmed kit, deep synth bass, bright synth hooks, layered vocal-chop textures, glossy uptempo global-pop lift, radio-bright mix, synth-led textures, electric guitar and a prominent kit carrying the arrangement, joyful, melodic and energetic",
+      "suno_prompt": "[style: worldwide chart pop, K-pop-adjacent production sheen] [tempo: 130 BPM] [mood: joyful, melodic, energetic] [instruments: programmed kit, synth bass, synth hooks, vocal-chop textures] [vocal: confident lead vocal, bright unison hook, layered group harmonies]"
     },
     "INMAA": {
       "city": "Chennai",
@@ -2963,6 +2866,8 @@
           "energetic"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "KE-02",
         "AU-01",
@@ -3008,6 +2913,8 @@
           "energetic"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "AR-10",
         "AE-04",
@@ -3053,6 +2960,8 @@
           "energetic"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "AE-04",
         "AE-07",
@@ -3098,6 +3007,8 @@
           "energetic"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "NL-01",
         "ES-01",
@@ -3281,9 +3192,9 @@
       "nearest5": [
         "UG-04",
         "TZ-01",
-        "CM-12",
-        "NG-01",
-        "NG-11"
+        "HK-15",
+        "IT-14",
+        "CM-12"
       ]
     },
     {
@@ -3376,8 +3287,8 @@
         "KE-02",
         "ZA-02",
         "EG-02",
-        "KE-03",
-        "KE-04"
+        "AE-14",
+        "KE-03"
       ]
     },
     {
@@ -3691,12 +3602,14 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "UG-03",
         "UG-08",
         "UG-05",
-        "ZW-08",
-        "UG-11"
+        "UG-14",
+        "ZW-08"
       ]
     },
     {
@@ -3736,12 +3649,14 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "UG-06",
         "UG-07",
         "UG-05",
         "UG-03",
-        "UG-01"
+        "UG-14"
       ]
     },
     {
@@ -3781,6 +3696,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "UG-01",
         "UG-05",
@@ -3826,12 +3743,14 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "TZ-04",
+        "IT-14",
         "TZ-01",
         "UG-11",
-        "UG-09",
-        "GB-01"
+        "UG-09"
       ]
     },
     {
@@ -4246,12 +4165,14 @@
       "heard": [
         "riq tambourine"
       ],
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "CV-09",
-        "CV-11",
-        "BR-08",
-        "BR-11",
-        "MX-12"
+        "BR-16",
+        "BR-14",
+        "MX-16",
+        "BR-13"
       ]
     },
     {
@@ -4294,6 +4215,8 @@
       "heard": [
         "riq tambourine"
       ],
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "CO-07",
         "CV-01",
@@ -4342,12 +4265,14 @@
       "heard": [
         "riq tambourine"
       ],
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "CV-03",
         "UG-03",
+        "UG-14",
         "AO-02",
-        "ZW-07",
-        "CV-12"
+        "ZW-07"
       ]
     },
     {
@@ -4390,6 +4315,8 @@
       "heard": [
         "riq tambourine"
       ],
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "CV-02",
         "CO-01",
@@ -4631,12 +4558,14 @@
         "timbales",
         "bajo sexto"
       ],
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "MX-03",
         "MX-04",
         "MX-02",
         "MX-06",
-        "MX-10"
+        "MX-15"
       ]
     },
     {
@@ -4680,12 +4609,14 @@
         "timbales",
         "bajo sexto"
       ],
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "MX-10",
         "MX-03",
+        "MX-13",
         "BR-06",
-        "CV-02",
-        "MX-01"
+        "CV-02"
       ]
     },
     {
@@ -4729,12 +4660,14 @@
         "timbales",
         "bajo sexto"
       ],
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "MX-02",
         "MX-10",
         "MX-01",
-        "CO-08",
-        "CO-02"
+        "MX-13",
+        "CO-08"
       ]
     },
     {
@@ -4778,12 +4711,14 @@
         "timbales",
         "bajo sexto"
       ],
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
+        "MX-15",
         "MX-01",
         "MX-05",
         "MX-02",
-        "CV-02",
-        "MX-08"
+        "CV-02"
       ]
     },
     {
@@ -4823,6 +4758,8 @@
           "love"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "US-04",
         "TH-12",
@@ -4868,6 +4805,8 @@
           "love"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "TH-10",
         "US-01",
@@ -4913,6 +4852,8 @@
           "love"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "US-04",
         "TZ-15",
@@ -4958,6 +4899,8 @@
           "love"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "US-01",
         "US-03",
@@ -5193,10 +5136,10 @@
       },
       "nearest5": [
         "ID-03",
+        "CA-12",
         "AU-01",
         "AE-01",
-        "MY-03",
-        "IN-03"
+        "MY-03"
       ]
     },
     {
@@ -5284,9 +5227,9 @@
       "nearest5": [
         "AU-01",
         "ID-01",
-        "VN-01",
-        "AE-01",
-        "AU-02"
+        "CA-11",
+        "CA-12",
+        "VN-01"
       ]
     },
     {
@@ -5879,7 +5822,7 @@
         "SG-05",
         "AR-03",
         "AR-09",
-        "IN-06"
+        "DO-14"
       ]
     },
     {
@@ -5919,6 +5862,8 @@
           "energetic"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "BR-04",
         "CV-03",
@@ -5964,12 +5909,14 @@
           "energetic"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "MX-03",
+        "CA-10",
         "CO-08",
-        "CV-01",
-        "MX-10",
-        "CO-07"
+        "MX-13",
+        "CV-01"
       ]
     },
     {
@@ -6009,6 +5956,8 @@
           "energetic"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "CO-12",
         "GR-02",
@@ -6054,6 +6003,8 @@
           "energetic"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "GR-01",
         "FI-04",
@@ -6194,7 +6145,7 @@
         "PH-04",
         "PH-02",
         "AE-01",
-        "ID-03"
+        "CA-12"
       ]
     },
     {
@@ -6282,9 +6233,9 @@
       "nearest5": [
         "AU-02",
         "ID-03",
+        "CA-11",
         "AU-04",
-        "AE-01",
-        "DO-02"
+        "AE-01"
       ]
     },
     {
@@ -6374,7 +6325,7 @@
         "GB-04",
         "GB-01",
         "SE-02",
-        "KR-07"
+        "AE-13"
       ]
     },
     {
@@ -6505,11 +6456,11 @@
         ]
       },
       "nearest5": [
+        "CA-10",
         "NZ-01",
         "UG-02",
         "TH-09",
-        "CO-08",
-        "MY-12"
+        "CO-08"
       ]
     },
     {
@@ -6686,10 +6637,10 @@
       },
       "nearest5": [
         "CV-03",
+        "UG-14",
         "BR-04",
         "CV-04",
-        "CO-01",
-        "CO-08"
+        "CO-01"
       ]
     },
     {
@@ -7179,6 +7130,8 @@
           "deep"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "TW-11",
         "TW-07",
@@ -7224,6 +7177,8 @@
           "deep"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "TW-01",
         "DE-12",
@@ -7269,6 +7224,8 @@
           "deep"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "TW-07",
         "VN-09",
@@ -7314,6 +7271,8 @@
           "deep"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "TW-07",
         "NG-09",
@@ -7361,10 +7320,10 @@
       },
       "nearest5": [
         "TR-05",
+        "SE-15",
         "TR-06",
         "EG-05",
-        "TR-07",
-        "NL-03"
+        "TR-07"
       ]
     },
     {
@@ -7406,10 +7365,10 @@
       },
       "nearest5": [
         "TR-06",
+        "DE-13",
         "EG-04",
         "EG-12",
-        "KR-04",
-        "PL-04"
+        "KR-04"
       ]
     },
     {
@@ -7539,6 +7498,8 @@
           "love"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "AU-02",
         "AU-04",
@@ -7584,6 +7545,8 @@
           "love"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "MY-07",
         "MY-11",
@@ -7629,6 +7592,8 @@
           "love"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "MY-01",
         "AE-01",
@@ -7674,6 +7639,8 @@
           "love"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "MY-10",
         "TH-09",
@@ -7719,12 +7686,14 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "DE-04",
         "DE-12",
         "EG-08",
         "FR-04",
-        "DE-02"
+        "DE-15"
       ]
     },
     {
@@ -7764,12 +7733,14 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
+        "DE-15",
+        "DE-14",
         "DE-01",
         "NL-09",
-        "NL-12",
-        "JM-04",
-        "PL-02"
+        "NL-12"
       ]
     },
     {
@@ -7809,6 +7780,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "TR-02",
         "EG-08",
@@ -7854,12 +7827,14 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "DE-01",
         "DE-10",
+        "DE-15",
         "TR-11",
-        "FR-04",
-        "DE-12"
+        "FR-04"
       ]
     },
     {
@@ -7896,6 +7871,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "INIXC-02",
         "DO-07",
@@ -7947,6 +7924,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "FR-05",
         "FR-07",
@@ -8001,6 +7980,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "FR-04",
         "PL-09",
@@ -8043,6 +8024,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "CI-04",
         "FR-03",
@@ -8270,6 +8253,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "IT-11",
         "IT-03",
@@ -8312,6 +8297,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "SE-07",
         "IT-03",
@@ -8359,6 +8346,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "IT-01",
         "IT-04",
@@ -8401,12 +8390,14 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "IT-03",
         "IT-01",
+        "IT-15",
         "IT-02",
-        "IT-05",
-        "IT-06"
+        "IT-05"
       ]
     },
     {
@@ -8553,10 +8544,10 @@
       },
       "nearest5": [
         "SG-03",
+        "SE-13",
         "SG-01",
         "NL-01",
-        "NL-09",
-        "NL-12"
+        "NL-09"
       ]
     },
     {
@@ -8824,12 +8815,14 @@
           "love"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "EG-05",
         "SE-05",
-        "SE-07",
-        "CI-04",
-        "DO-05"
+        "SE-15",
+        "SE-14",
+        "SE-07"
       ]
     },
     {
@@ -8866,6 +8859,8 @@
           "love"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "AU-03",
         "FR-01",
@@ -8908,12 +8903,14 @@
           "love"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
+        "IT-15",
         "PL-03",
         "INIXC-02",
         "INIXC-03",
-        "JM-03",
-        "KR-01"
+        "JM-03"
       ]
     },
     {
@@ -8950,12 +8947,14 @@
           "love"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "RS-08",
         "NL-09",
+        "SE-16",
         "SG-01",
-        "SG-11",
-        "RO-07"
+        "SG-11"
       ]
     },
     {
@@ -9223,10 +9222,10 @@
       },
       "nearest5": [
         "MA-03",
+        "IT-16",
         "DO-07",
         "FR-01",
-        "TR-03",
-        "EG-03"
+        "TR-03"
       ]
     },
     {
@@ -9362,11 +9361,11 @@
       "hidden": true,
       "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
+        "TW-16",
         "VN-03",
         "VN-04",
         "SE-12",
-        "CA-05",
-        "SA-07"
+        "TW-14"
       ]
     },
     {
@@ -9451,10 +9450,10 @@
       "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "VN-04",
+        "TW-16",
         "VN-01",
         "SE-12",
-        "CA-05",
-        "CA-07"
+        "TW-14"
       ]
     },
     {
@@ -9497,8 +9496,8 @@
         "VN-03",
         "SE-12",
         "VN-01",
-        "CA-05",
-        "CA-07"
+        "TW-16",
+        "TW-15"
       ]
     },
     {
@@ -9543,12 +9542,14 @@
           "romantic"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "SG-03",
         "NL-09",
         "SE-04",
         "NL-10",
-        "NL-03"
+        "AE-16"
       ]
     },
     {
@@ -9585,6 +9586,8 @@
           "romantic"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "KE-12",
         "KE-06",
@@ -9627,6 +9630,8 @@
           "romantic"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "SG-01",
         "NL-03",
@@ -9672,6 +9677,8 @@
           "romantic"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "SG-03",
         "RS-05",
@@ -9714,6 +9721,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "ZW-01",
         "ET-07",
@@ -9756,6 +9765,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "HK-04",
         "HK-10",
@@ -9798,6 +9809,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "HK-07",
         "US-10",
@@ -9840,6 +9853,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "HK-02",
         "HK-10",
@@ -10805,10 +10820,10 @@
       },
       "nearest5": [
         "PT-02",
+        "DO-16",
         "GH-10",
-        "GH-04",
-        "AO-08",
-        "CM-03"
+        "DO-15",
+        "GH-04"
       ]
     },
     {
@@ -10891,8 +10906,8 @@
         "EG-04",
         "ZW-07",
         "JM-01",
-        "INHYD-03",
-        "EG-12"
+        "DE-15",
+        "INHYD-03"
       ]
     },
     {
@@ -10931,10 +10946,10 @@
       },
       "nearest5": [
         "CM-03",
+        "DO-15",
         "KE-02",
         "GH-01",
-        "GH-03",
-        "CM-04"
+        "GH-03"
       ]
     },
     {
@@ -11228,7 +11243,7 @@
         "JM-07",
         "JM-03",
         "JM-06",
-        "DE-02"
+        "DE-15"
       ]
     },
     {
@@ -11265,6 +11280,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "DO-03",
         "MA-03",
@@ -11307,12 +11324,14 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "DO-04",
         "AO-01",
         "AO-04",
         "DO-03",
-        "DO-01"
+        "AE-14"
       ]
     },
     {
@@ -11349,6 +11368,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "DO-01",
         "INIXC-03",
@@ -11391,6 +11412,8 @@
           "happy"
         ]
       },
+      "hidden": true,
+      "hidden_reason": "rolling window: older than the newest 3 chart weeks",
       "nearest5": [
         "DO-03",
         "DO-02",
@@ -11658,9 +11681,9 @@
       "nearest5": [
         "IN-05",
         "ZW-03",
+        "DO-14",
         "ZW-01",
-        "JM-05",
-        "INHYD-03"
+        "JM-05"
       ]
     },
     {
@@ -12034,11 +12057,11 @@
         ]
       },
       "nearest5": [
+        "DO-15",
         "AO-05",
         "ZW-05",
         "AO-02",
-        "AO-07",
-        "ES-05"
+        "AO-07"
       ]
     },
     {
@@ -12383,10 +12406,10 @@
       },
       "nearest5": [
         "CI-06",
+        "DO-16",
         "GH-05",
         "FR-06",
-        "CI-07",
-        "GH-07"
+        "CI-07"
       ]
     },
     {
@@ -12427,10 +12450,10 @@
       },
       "nearest5": [
         "GH-05",
+        "DO-16",
         "GH-06",
         "FR-06",
-        "GH-08",
-        "CI-07"
+        "GH-08"
       ]
     },
     {
@@ -12650,7 +12673,7 @@
         "MA-12",
         "DE-02",
         "MA-06",
-        "NL-11"
+        "DE-15"
       ]
     },
     {
@@ -12735,10 +12758,10 @@
       },
       "nearest5": [
         "SG-08",
-        "RO-05",
-        "RO-06",
-        "RO-07",
-        "NL-08"
+        "SG-13",
+        "SG-15",
+        "SG-14",
+        "SG-16"
       ]
     },
     {
@@ -12913,8 +12936,8 @@
         "HK-08",
         "HK-07",
         "HK-04",
-        "NL-03",
-        "HK-10"
+        "SE-13",
+        "NL-03"
       ]
     },
     {
@@ -13584,11 +13607,11 @@
         ]
       },
       "nearest5": [
+        "CO-16",
         "CO-09",
+        "CO-14",
         "CO-06",
-        "CO-11",
-        "BR-08",
-        "MX-05"
+        "CO-11"
       ]
     },
     {
@@ -13630,9 +13653,9 @@
       "nearest5": [
         "CO-05",
         "CO-11",
+        "CO-16",
         "BR-08",
-        "VN-14",
-        "CV-11"
+        "CO-14"
       ]
     },
     {
@@ -13673,10 +13696,10 @@
       },
       "nearest5": [
         "CO-08",
+        "MX-13",
         "MY-06",
         "BR-02",
-        "TH-02",
-        "CV-02"
+        "TH-02"
       ]
     },
     {
@@ -13719,8 +13742,8 @@
         "CO-07",
         "CV-02",
         "TH-02",
-        "TH-01",
-        "MY-06"
+        "MX-13",
+        "TH-01"
       ]
     },
     {
@@ -14318,7 +14341,7 @@
         "BR-11",
         "BR-12",
         "MX-09",
-        "CV-05"
+        "CO-16"
       ]
     },
     {
@@ -14412,7 +14435,7 @@
         "CV-07",
         "CV-04",
         "FI-05",
-        "BR-08"
+        "CO-16"
       ]
     },
     {
@@ -14455,11 +14478,11 @@
         "riq tambourine"
       ],
       "nearest5": [
+        "BR-13",
         "CV-11",
         "CV-10",
-        "BR-11",
-        "CV-05",
-        "CO-05"
+        "MX-16",
+        "BR-11"
       ]
     },
     {
@@ -14998,10 +15021,10 @@
       },
       "nearest5": [
         "CV-01",
+        "CA-10",
+        "CA-09",
         "MZ-02",
-        "IT-10",
-        "ZW-05",
-        "MY-04"
+        "IT-10"
       ]
     },
     {
@@ -15572,8 +15595,8 @@
         "US-06",
         "US-08",
         "US-07",
-        "US-04",
-        "GR-12"
+        "US-15",
+        "US-04"
       ]
     },
     {
@@ -15616,8 +15639,8 @@
         "US-05",
         "US-07",
         "IS-08",
-        "IS-06",
-        "IS-07"
+        "US-15",
+        "IS-06"
       ]
     },
     {
@@ -15793,7 +15816,7 @@
         "DE-09",
         "DE-05",
         "DE-04",
-        "GH-09"
+        "FR-16"
       ]
     },
     {
@@ -15966,10 +15989,10 @@
       },
       "nearest5": [
         "SE-10",
+        "SG-15",
+        "SE-14",
         "SG-07",
-        "SE-01",
-        "SE-05",
-        "EG-05"
+        "SE-01"
       ]
     },
     {
@@ -16054,10 +16077,10 @@
       },
       "nearest5": [
         "SE-12",
+        "TW-15",
+        "TW-16",
         "SE-11",
-        "SE-07",
-        "RO-04",
-        "VN-15"
+        "SE-07"
       ]
     },
     {
@@ -16102,7 +16125,7 @@
         "UG-01",
         "CM-04",
         "ET-07",
-        "UG-08"
+        "UG-14"
       ]
     },
     {
@@ -16147,7 +16170,7 @@
         "UG-07",
         "UG-05",
         "UG-03",
-        "UG-10"
+        "UG-14"
       ]
     },
     {
@@ -16191,8 +16214,8 @@
         "UG-02",
         "UG-06",
         "UG-03",
-        "CV-01",
-        "UG-05"
+        "UG-13",
+        "UG-14"
       ]
     },
     {
@@ -16236,8 +16259,8 @@
         "UG-01",
         "UG-03",
         "UG-05",
-        "PT-07",
-        "UG-11"
+        "UG-14",
+        "PT-07"
       ]
     },
     {
@@ -16283,9 +16306,9 @@
       "nearest5": [
         "MX-08",
         "MX-07",
+        "BR-16",
         "CO-05",
-        "CO-09",
-        "MX-09"
+        "CO-09"
       ]
     },
     {
@@ -16330,10 +16353,10 @@
       "built_as": "MX-02",
       "nearest5": [
         "MX-01",
+        "MX-13",
         "MX-10",
-        "MX-05",
-        "MX-04",
-        "MX-02"
+        "MX-15",
+        "MX-05"
       ]
     },
     {
@@ -16378,10 +16401,10 @@
       "built_as": "MX-03",
       "nearest5": [
         "MX-08",
+        "MX-16",
+        "BR-16",
         "MX-05",
-        "CV-09",
-        "CO-10",
-        "BR-01"
+        "CV-09"
       ]
     },
     {
@@ -16515,11 +16538,11 @@
       "heard": [],
       "built_as": "FR-02",
       "nearest5": [
+        "DO-16",
         "CI-06",
         "CI-07",
         "GH-06",
-        "GH-05",
-        "CI-05"
+        "GH-05"
       ]
     },
     {
@@ -16609,7 +16632,7 @@
         "FR-02",
         "DE-04",
         "JM-06",
-        "CI-12"
+        "DE-15"
       ]
     },
     {
@@ -16650,11 +16673,11 @@
       "heard": [],
       "built_as": "CI-01",
       "nearest5": [
+        "DO-13",
+        "DO-16",
         "CI-07",
         "FR-06",
-        "CI-06",
-        "CI-08",
-        "GH-06"
+        "CI-06"
       ]
     },
     {
@@ -16696,10 +16719,10 @@
       "built_as": "CI-02",
       "nearest5": [
         "GH-06",
+        "DO-16",
         "CI-07",
         "FR-06",
-        "GH-05",
-        "CI-05"
+        "GH-05"
       ]
     },
     {
@@ -16741,10 +16764,10 @@
       "built_as": "CI-03",
       "nearest5": [
         "CI-06",
+        "DO-16",
         "FR-06",
         "CI-05",
-        "GH-06",
-        "GH-05"
+        "GH-06"
       ]
     },
     {
@@ -17409,7 +17432,7 @@
         "GR-08",
         "IE-03",
         "GR-05",
-        "IE-08"
+        "MY-14"
       ]
     },
     {
@@ -17497,7 +17520,7 @@
         "ID-09",
         "IE-02",
         "US-10",
-        "IS-03"
+        "US-13"
       ]
     },
     {
@@ -17540,9 +17563,9 @@
       "nearest5": [
         "GB-07",
         "GB-06",
+        "HK-13",
         "GB-12",
-        "FI-09",
-        "ID-08"
+        "FI-09"
       ]
     },
     {
@@ -18132,8 +18155,8 @@
         "RO-04",
         "NL-08",
         "RO-05",
-        "PE-03",
-        "IT-09"
+        "SG-14",
+        "PE-03"
       ]
     },
     {
@@ -18219,9 +18242,9 @@
       "nearest5": [
         "NL-08",
         "RO-02",
+        "SG-13",
         "NL-07",
-        "RO-01",
-        "IT-05"
+        "RO-01"
       ]
     },
     {
@@ -18890,10 +18913,10 @@
       "heard": [],
       "nearest5": [
         "PT-01",
+        "DO-14",
         "AO-05",
         "INMAA-02",
-        "MA-01",
-        "ES-05"
+        "MA-01"
       ]
     },
     {
@@ -18935,9 +18958,9 @@
       "nearest5": [
         "INMAA-02",
         "INMAA-07",
+        "FR-16",
         "MA-02",
-        "INMAA-01",
-        "DO-07"
+        "INMAA-01"
       ]
     },
     {
@@ -18981,7 +19004,7 @@
         "INIXC-03",
         "JM-03",
         "DE-01",
-        "INIXC-06"
+        "DE-13"
       ]
     },
     {
@@ -19837,10 +19860,10 @@
       "built_as": "CM-04",
       "nearest5": [
         "CM-06",
+        "UG-14",
         "NG-07",
         "CM-05",
-        "CM-04",
-        "CM-03"
+        "CM-04"
       ]
     },
     {
@@ -19927,8 +19950,8 @@
         "UA-04",
         "UA-01",
         "UA-05",
-        "IS-05",
-        "IN-11"
+        "MY-16",
+        "IS-05"
       ]
     },
     {
@@ -20016,7 +20039,7 @@
         "UA-01",
         "UA-03",
         "UA-05",
-        "IN-11"
+        "MY-16"
       ]
     },
     {
@@ -20413,11 +20436,11 @@
       "heard": [],
       "built_as": "EG-01",
       "nearest5": [
+        "SE-14",
         "JM-05",
         "SE-01",
-        "EG-06",
-        "NL-09",
-        "EG-01"
+        "SE-16",
+        "EG-06"
       ]
     },
     {
@@ -20461,8 +20484,8 @@
         "EG-05",
         "GH-11",
         "SE-01",
-        "MA-06",
-        "INMAA-04"
+        "SE-14",
+        "MA-06"
       ]
     },
     {
@@ -20550,9 +20573,9 @@
       "nearest5": [
         "EG-07",
         "DE-01",
+        "DE-15",
         "DE-10",
-        "EG-12",
-        "DE-04"
+        "EG-12"
       ]
     },
     {
@@ -20998,11 +21021,11 @@
       "heard": [],
       "built_as": "ES-02",
       "nearest5": [
+        "CA-09",
         "CA-06",
         "DO-10",
         "IT-08",
-        "MZ-02",
-        "DO-06"
+        "MZ-02"
       ]
     },
     {
@@ -21137,7 +21160,7 @@
         "ET-07",
         "KE-02",
         "CM-03",
-        "ZW-09"
+        "UG-13"
       ]
     },
     {
@@ -22396,8 +22419,8 @@
         "AO-04",
         "SG-09",
         "RO-07",
-        "SG-10",
-        "KR-02"
+        "SG-14",
+        "SG-10"
       ]
     },
     {
@@ -22621,8 +22644,8 @@
         "PL-08",
         "RS-04",
         "RS-06",
-        "NG-09",
-        "PL-02"
+        "DE-14",
+        "NG-09"
       ]
     },
     {
@@ -23158,11 +23181,11 @@
       "heard": [],
       "built_as": "AE-02",
       "nearest5": [
+        "AE-16",
         "SA-04",
         "AE-08",
         "SA-02",
-        "AE-07",
-        "AE-11"
+        "AE-07"
       ]
     },
     {
@@ -23206,8 +23229,8 @@
         "EG-11",
         "AE-12",
         "AE-10",
-        "FR-02",
-        "MA-11"
+        "DE-16",
+        "FR-02"
       ]
     },
     {
@@ -23257,7 +23280,7 @@
         "FR-02",
         "FR-08",
         "CI-04",
-        "DE-04"
+        "DE-16"
       ]
     },
     {
@@ -23484,7 +23507,7 @@
         "BR-12",
         "BR-11",
         "MX-09",
-        "BR-08"
+        "CO-16"
       ]
     },
     {
@@ -23527,11 +23550,11 @@
       ],
       "built_as": "BR-02",
       "nearest5": [
+        "CO-16",
         "BR-11",
         "BR-12",
         "CV-03",
-        "BR-09",
-        "BR-04"
+        "BR-09"
       ]
     },
     {
@@ -23575,10 +23598,10 @@
       "built_as": "BR-03",
       "nearest5": [
         "BR-12",
+        "CO-16",
         "BR-09",
         "BR-08",
-        "BR-05",
-        "BR-01"
+        "BR-13"
       ]
     },
     {
@@ -23623,9 +23646,9 @@
       "nearest5": [
         "BR-11",
         "BR-09",
+        "CO-16",
         "BR-07",
-        "MX-09",
-        "BR-05"
+        "MX-09"
       ]
     },
     {
@@ -24027,10 +24050,10 @@
       "built_as": "CO-01",
       "nearest5": [
         "CO-05",
+        "CO-14",
         "CO-11",
-        "MX-09",
-        "MX-05",
-        "CO-06"
+        "CO-16",
+        "CO-15"
       ]
     },
     {
@@ -24074,8 +24097,8 @@
         "CV-09",
         "CV-11",
         "CV-06",
-        "CO-05",
-        "MX-07"
+        "BR-16",
+        "BR-14"
       ]
     },
     {
@@ -24116,11 +24139,11 @@
       "heard": [],
       "built_as": "CO-03",
       "nearest5": [
+        "CO-16",
+        "CO-14",
         "CO-09",
         "CO-05",
-        "CO-06",
-        "BR-08",
-        "CV-07"
+        "CO-06"
       ]
     },
     {
@@ -25871,11 +25894,11 @@
       "heard": [],
       "built_as": "GH-02",
       "nearest5": [
+        "DO-15",
+        "DO-14",
         "GH-07",
         "GH-05",
-        "GH-03",
-        "CM-01",
-        "INIXC-05"
+        "GH-03"
       ]
     },
     {
@@ -26053,9 +26076,9 @@
       "nearest5": [
         "MY-06",
         "UG-02",
+        "UG-14",
         "CM-08",
-        "UG-06",
-        "UG-07"
+        "UG-06"
       ]
     },
     {
@@ -26098,9 +26121,9 @@
       "nearest5": [
         "UG-12",
         "UG-04",
+        "IT-14",
         "MA-02",
-        "EG-02",
-        "UG-09"
+        "IT-16"
       ]
     },
     {
@@ -26378,10 +26401,10 @@
       "built_as": "MX-01",
       "nearest5": [
         "CV-05",
+        "CO-16",
         "BR-09",
         "BR-12",
-        "CO-09",
-        "CV-08"
+        "CO-09"
       ]
     },
     {
@@ -26427,9 +26450,9 @@
       "nearest5": [
         "MX-02",
         "MX-03",
-        "CV-02",
-        "CO-07",
-        "CO-01"
+        "MX-15",
+        "MX-13",
+        "CV-02"
       ]
     },
     {
@@ -26524,8 +26547,8 @@
         "CV-09",
         "CO-10",
         "MX-11",
-        "CV-06",
-        "BR-01"
+        "BR-15",
+        "CV-06"
       ]
     },
     {
@@ -27197,10 +27220,10 @@
       "built_as": "FR-03",
       "nearest5": [
         "IT-03",
+        "IT-15",
         "ES-07",
         "FR-01",
-        "IT-07",
-        "IT-04"
+        "IT-07"
       ]
     },
     {
@@ -27433,11 +27456,11 @@
       "heard": [],
       "built_as": "IT-04",
       "nearest5": [
+        "CA-10",
         "IT-10",
         "MY-04",
         "IT-08",
-        "PT-08",
-        "KR-09"
+        "PT-08"
       ]
     },
     {
@@ -27613,11 +27636,11 @@
       "heard": [],
       "built_as": "SE-04",
       "nearest5": [
+        "TW-16",
         "VN-04",
         "VN-03",
         "VN-01",
-        "SE-08",
-        "SE-11"
+        "SE-08"
       ]
     },
     {
@@ -27659,10 +27682,10 @@
       "built_as": "MA-01",
       "nearest5": [
         "MA-11",
+        "FR-16",
         "EG-11",
         "MA-12",
-        "MA-10",
-        "INMAA-02"
+        "MA-10"
       ]
     },
     {
@@ -28022,7 +28045,7 @@
         "ET-04",
         "ZW-10",
         "ZW-11",
-        "ET-12"
+        "HK-15"
       ]
     },
     {
@@ -28109,10 +28132,10 @@
       "built_as": "HK-03",
       "nearest5": [
         "HK-12",
+        "HK-16",
         "HK-03",
         "HK-10",
-        "HK-07",
-        "ET-12"
+        "HK-07"
       ]
     },
     {
@@ -28333,11 +28356,11 @@
       "heard": [],
       "built_as": "ZW-04",
       "nearest5": [
+        "HK-15",
         "ZW-09",
         "ET-09",
         "ET-07",
-        "ET-12",
-        "ZW-11"
+        "ET-12"
       ]
     },
     {
@@ -28425,9 +28448,9 @@
       "nearest5": [
         "ES-06",
         "IT-08",
-        "SG-12",
-        "AU-03",
-        "SE-03"
+        "CA-09",
+        "CA-10",
+        "SG-12"
       ]
     },
     {
@@ -28919,10 +28942,10 @@
       "built_as": "CV-01",
       "nearest5": [
         "CV-11",
+        "MX-16",
         "BR-01",
         "CO-10",
-        "CV-06",
-        "CV-10"
+        "CV-06"
       ]
     },
     {
@@ -29370,9 +29393,9 @@
       "nearest5": [
         "CM-12",
         "NG-01",
+        "UG-15",
         "TZ-04",
-        "TZ-01",
-        "UG-04"
+        "HK-15"
       ]
     },
     {
@@ -29415,9 +29438,9 @@
       "nearest5": [
         "CM-11",
         "NG-01",
+        "UG-15",
         "TZ-04",
-        "NG-13",
-        "NG-03"
+        "NG-13"
       ]
     },
     {
@@ -29460,9 +29483,9 @@
       "nearest5": [
         "RO-06",
         "RO-07",
+        "SG-16",
         "RO-03",
-        "IT-09",
-        "PL-11"
+        "IT-09"
       ]
     },
     {
@@ -29551,8 +29574,8 @@
         "SG-12",
         "RO-05",
         "SG-11",
-        "SG-09",
-        "KR-06"
+        "SG-16",
+        "SG-09"
       ]
     },
     {
@@ -29999,10 +30022,10 @@
       "built_as": "IE-01",
       "nearest5": [
         "IE-04",
+        "US-16",
         "IE-03",
         "IE-02",
-        "PH-12",
-        "IS-05"
+        "PH-12"
       ]
     },
     {
@@ -30407,7 +30430,7 @@
         "IS-07",
         "US-06",
         "GR-10",
-        "GR-12"
+        "MY-14"
       ]
     },
     {
@@ -30496,8 +30519,8 @@
         "IS-06",
         "IS-07",
         "US-06",
-        "US-05",
-        "GR-12"
+        "US-15",
+        "MY-14"
       ]
     },
     {
@@ -31080,9 +31103,9 @@
       "nearest5": [
         "INMAA-02",
         "HK-01",
+        "DO-14",
         "ZW-01",
-        "JM-02",
-        "EG-12"
+        "JM-02"
       ]
     },
     {
@@ -31258,11 +31281,11 @@
       "heard": [],
       "built_as": "INIXC-01",
       "nearest5": [
+        "DO-14",
         "DE-01",
         "CL-02",
         "FR-03",
-        "DE-04",
-        "ZW-01"
+        "DE-04"
       ]
     },
     {
@@ -31348,11 +31371,11 @@
       "heard": [],
       "built_as": "INIXC-03",
       "nearest5": [
+        "DE-15",
         "DE-01",
-        "DE-02",
-        "SE-01",
-        "EG-08",
-        "EG-05"
+        "SE-13",
+        "DE-16",
+        "DE-02"
       ]
     },
     {
@@ -31846,8 +31869,8 @@
         "ET-09",
         "ET-11",
         "ET-12",
-        "HK-12",
-        "ET-04"
+        "HK-15",
+        "HK-12"
       ]
     },
     {
@@ -31981,8 +32004,8 @@
         "GR-10",
         "GR-12",
         "NZ-12",
-        "GR-11",
-        "GR-04"
+        "MY-14",
+        "GR-11"
       ]
     },
     {
@@ -32025,9 +32048,9 @@
       "nearest5": [
         "GR-12",
         "GR-09",
+        "MY-14",
         "NZ-12",
-        "IS-06",
-        "GR-04"
+        "IS-06"
       ]
     },
     {
@@ -32115,9 +32138,9 @@
       "nearest5": [
         "GR-10",
         "GR-09",
+        "MY-14",
         "IS-06",
-        "NZ-12",
-        "US-05"
+        "NZ-12"
       ]
     },
     {
@@ -32162,7 +32185,7 @@
         "GB-12",
         "FI-10",
         "GB-05",
-        "DK-04"
+        "HK-13"
       ]
     },
     {
@@ -33159,8 +33182,8 @@
         "NG-12",
         "MZ-03",
         "PT-10",
-        "PT-09",
-        "ES-10"
+        "TW-14",
+        "PT-09"
       ]
     },
     {
@@ -33382,10 +33405,10 @@
       "built_as": "AR-04",
       "nearest5": [
         "SA-08",
+        "CA-11",
         "SA-03",
         "TR-05",
-        "AR-11",
-        "ES-11"
+        "AR-11"
       ]
     },
     {
@@ -33563,9 +33586,9 @@
       "nearest5": [
         "PH-09",
         "IE-04",
+        "US-16",
         "IE-05",
-        "PH-08",
-        "IE-03"
+        "PH-08"
       ]
     },
     {
@@ -34506,11 +34529,11 @@
       "heard": [],
       "built_as": "NL-01",
       "nearest5": [
+        "SE-16",
         "NL-12",
         "RS-08",
         "NL-10",
-        "SG-01",
-        "SE-04"
+        "SG-01"
       ]
     },
     {
@@ -34598,9 +34621,9 @@
       "nearest5": [
         "NL-09",
         "MA-05",
-        "EG-05",
-        "NL-12",
-        "SE-04"
+        "SE-16",
+        "SG-15",
+        "EG-05"
       ]
     },
     {
@@ -35136,11 +35159,11 @@
       "heard": [],
       "built_as": "VN-03",
       "nearest5": [
+        "TW-15",
         "VN-01",
         "VN-13",
         "SE-12",
-        "CZ-01",
-        "SE-08"
+        "CZ-01"
       ]
     },
     {
@@ -35186,6 +35209,2906 @@
         "CZ-03",
         "TW-04",
         "VN-09"
+      ]
+    },
+    {
+      "id": "AE-13",
+      "region": "AE",
+      "file": "audio/AE-13.mp3",
+      "duration_s": 128.4,
+      "title": "Sahra Tawila",
+      "artist": "Bahr Al Fajr Lamplight",
+      "mirrors_rank": 3,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        212
+      ],
+      "stage1_seed": 211,
+      "lufs": -14.2,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Mid-tempo Gulf-chart pop instrumental, 115 BPM, minor key, reggaeton-leaning drum groove, deep sub bass, trap hi-hat rolls, ornamented string and reed melody, cinematic and emotional, glossy modern mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, joyful, energetic and romantic",
+      "readout": {
+        "bpm": 115.36,
+        "mode": "minor",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "AE-01",
+      "nearest5": [
+        "AU-03",
+        "AE-15",
+        "SG-12",
+        "NL-10",
+        "SE-02"
+      ]
+    },
+    {
+      "id": "AE-14",
+      "region": "AE",
+      "file": "audio/AE-14.mp3",
+      "duration_s": 117.92,
+      "title": "Hawa Al Sagheera",
+      "artist": "Marina Kamanjah Rooftop Crew",
+      "mirrors_rank": 4,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        112
+      ],
+      "stage1_seed": 111,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Mid-tempo Gulf-chart pop instrumental, 115 BPM, minor key, reggaeton-leaning drum groove, deep sub bass, trap hi-hat rolls, ornamented string and reed melody, cinematic and emotional, glossy modern mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, joyful, energetic and romantic",
+      "readout": {
+        "bpm": 115.36,
+        "mode": "minor",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "AE-02",
+      "nearest5": [
+        "DO-02",
+        "ES-01",
+        "ES-12",
+        "NG-02",
+        "ES-07"
+      ]
+    },
+    {
+      "id": "AE-15",
+      "region": "AE",
+      "file": "audio/AE-15.mp3",
+      "duration_s": 117.38,
+      "title": "Hawa Al Zarqa",
+      "artist": "Deira Corniche Collective",
+      "mirrors_rank": 5,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        612
+      ],
+      "stage1_seed": 611,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Mid-tempo Gulf-chart pop instrumental, 115 BPM, minor key, reggaeton-leaning drum groove, deep sub bass, trap hi-hat rolls, ornamented string and reed melody, cinematic and emotional, glossy modern mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, joyful, energetic and romantic",
+      "readout": {
+        "bpm": 115.36,
+        "mode": "minor",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "AE-03",
+      "nearest5": [
+        "AE-13",
+        "SE-02",
+        "DO-12",
+        "MA-04",
+        "INIXC-03"
+      ]
+    },
+    {
+      "id": "AE-16",
+      "region": "AE",
+      "file": "audio/AE-16.mp3",
+      "duration_s": 132.44,
+      "title": "Ghiyab Al Sagheera",
+      "artist": "Khor Dubai Set",
+      "mirrors_rank": 1,
+      "mirrors_cities": 2,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        512
+      ],
+      "stage1_seed": 511,
+      "lufs": -14.0,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Mid-tempo Gulf-chart pop instrumental, 115 BPM, minor key, reggaeton-leaning drum groove, deep sub bass, trap hi-hat rolls, ornamented string and reed melody, cinematic and emotional, glossy modern mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, joyful, energetic and romantic",
+      "readout": {
+        "bpm": 115.36,
+        "mode": "minor",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "AE-04",
+      "nearest5": [
+        "SG-01",
+        "AE-10",
+        "RS-07",
+        "AE-13",
+        "SG-12"
+      ]
+    },
+    {
+      "id": "UG-13",
+      "region": "UG",
+      "file": "audio/UG-13.mp3",
+      "duration_s": 132.48,
+      "title": "Munange Gwaffe",
+      "artist": "Ggaba Lakeside Society",
+      "mirrors_rank": 1,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        212
+      ],
+      "stage1_seed": 211,
+      "lufs": -14.0,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Ugandan afro-fusion instrumental, 133 BPM, major key, fast hand-drum and shaker patterns, bouncing bass, bright single-coil guitar riff, warm organ keys, up-tempo dance lilt, layered hand percussion, bass well forward and keyboard chords carrying the arrangement, romantic, deep and sunny",
+      "readout": {
+        "bpm": 132.51,
+        "mode": "major",
+        "instruments": [
+          "percussion",
+          "bass",
+          "keyboard"
+        ],
+        "moods": [
+          "love",
+          "deep",
+          "summer"
+        ]
+      },
+      "heard": [],
+      "built_as": "UG-01",
+      "nearest5": [
+        "HK-01",
+        "UG-05",
+        "ET-05",
+        "UG-14",
+        "UG-02"
+      ]
+    },
+    {
+      "id": "UG-14",
+      "region": "UG",
+      "file": "audio/UG-14.mp3",
+      "duration_s": 118.36,
+      "title": "Omukwano Leero",
+      "artist": "Ggaba Lakeside Radio",
+      "mirrors_rank": 2,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        412
+      ],
+      "stage1_seed": 411,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Ugandan afro-fusion instrumental, 133 BPM, major key, fast hand-drum and shaker patterns, bouncing bass, bright single-coil guitar riff, warm organ keys, up-tempo dance lilt, layered hand percussion, bass well forward and keyboard chords carrying the arrangement, romantic, deep and sunny",
+      "readout": {
+        "bpm": 132.51,
+        "mode": "major",
+        "instruments": [
+          "percussion",
+          "bass",
+          "keyboard"
+        ],
+        "moods": [
+          "love",
+          "deep",
+          "summer"
+        ]
+      },
+      "heard": [],
+      "built_as": "UG-02",
+      "nearest5": [
+        "CV-02",
+        "UG-05",
+        "UG-03",
+        "UG-01",
+        "UG-11"
+      ]
+    },
+    {
+      "id": "UG-15",
+      "region": "UG",
+      "file": "audio/UG-15.mp3",
+      "duration_s": 133.28,
+      "title": "Omukwano Ekiro",
+      "artist": "Munange Radio",
+      "mirrors_rank": 3,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        112
+      ],
+      "stage1_seed": 111,
+      "lufs": -14.3,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Ugandan afro-fusion instrumental, 133 BPM, major key, fast hand-drum and shaker patterns, bouncing bass, bright single-coil guitar riff, warm organ keys, up-tempo dance lilt, layered hand percussion, bass well forward and keyboard chords carrying the arrangement, romantic, deep and sunny",
+      "readout": {
+        "bpm": 132.51,
+        "mode": "major",
+        "instruments": [
+          "percussion",
+          "bass",
+          "keyboard"
+        ],
+        "moods": [
+          "love",
+          "deep",
+          "summer"
+        ]
+      },
+      "heard": [],
+      "built_as": "UG-03",
+      "nearest5": [
+        "CM-12",
+        "BR-09",
+        "ET-10",
+        "CM-11",
+        "BR-07"
+      ]
+    },
+    {
+      "id": "UG-16",
+      "region": "UG",
+      "file": "audio/UG-16.mp3",
+      "duration_s": 118.68,
+      "title": "Emmwanyi Gwaffe",
+      "artist": "Bodaboda Skyline Sessions",
+      "mirrors_rank": 4,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        512
+      ],
+      "stage1_seed": 511,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Ugandan afro-fusion instrumental, 133 BPM, major key, fast hand-drum and shaker patterns, bouncing bass, bright single-coil guitar riff, warm organ keys, up-tempo dance lilt, layered hand percussion, bass well forward and keyboard chords carrying the arrangement, romantic, deep and sunny",
+      "readout": {
+        "bpm": 132.51,
+        "mode": "major",
+        "instruments": [
+          "percussion",
+          "bass",
+          "keyboard"
+        ],
+        "moods": [
+          "love",
+          "deep",
+          "summer"
+        ]
+      },
+      "heard": [],
+      "built_as": "UG-04",
+      "nearest5": [
+        "UG-15",
+        "UG-01",
+        "UG-14",
+        "UG-08",
+        "UG-03"
+      ]
+    },
+    {
+      "id": "BR-13",
+      "region": "BR",
+      "file": "audio/BR-13.mp3",
+      "duration_s": 131.0,
+      "title": "Chorando na Viola Nova",
+      "artist": "Beira do Rio Sessions",
+      "mirrors_rank": 1,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        612
+      ],
+      "stage1_seed": 611,
+      "lufs": -14.2,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Brazilian sertanejo and funk instrumental, 87 BPM, minor key, tight snare and tamborim groove, punchy kick, sliding bass, accordion-coloured keys and steel-string acoustic guitar, festive arena energy, a prominent kit, acoustic guitar and bass well forward carrying the arrangement, romantic, joyful and energetic",
+      "readout": {
+        "bpm": 87.32,
+        "mode": "minor",
+        "instruments": [
+          "drums",
+          "guitar",
+          "bass"
+        ],
+        "moods": [
+          "love",
+          "happy",
+          "energetic"
+        ]
+      },
+      "heard": [
+        "riq tambourine"
+      ],
+      "built_as": "BR-01",
+      "nearest5": [
+        "BR-08",
+        "MX-16",
+        "CO-16",
+        "BR-14",
+        "BR-11"
+      ]
+    },
+    {
+      "id": "BR-14",
+      "region": "BR",
+      "file": "audio/BR-14.mp3",
+      "duration_s": 129.98,
+      "title": "Beira da Cerveja",
+      "artist": "Estrada Velha Sessions",
+      "mirrors_rank": 2,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        212
+      ],
+      "stage1_seed": 211,
+      "lufs": -14.2,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Brazilian sertanejo and funk instrumental, 87 BPM, minor key, tight snare and tamborim groove, punchy kick, sliding bass, accordion-coloured keys and steel-string acoustic guitar, festive arena energy, a prominent kit, acoustic guitar and bass well forward carrying the arrangement, romantic, joyful and energetic",
+      "readout": {
+        "bpm": 87.32,
+        "mode": "minor",
+        "instruments": [
+          "drums",
+          "guitar",
+          "bass"
+        ],
+        "moods": [
+          "love",
+          "happy",
+          "energetic"
+        ]
+      },
+      "heard": [
+        "riq tambourine"
+      ],
+      "built_as": "BR-02",
+      "nearest5": [
+        "BR-16",
+        "BR-13",
+        "BR-01",
+        "CO-10",
+        "CO-16"
+      ]
+    },
+    {
+      "id": "BR-15",
+      "region": "BR",
+      "file": "audio/BR-15.mp3",
+      "duration_s": 132.58,
+      "title": "Chorando na Estrada",
+      "artist": "Beira do Rio Trio",
+      "mirrors_rank": 3,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        512
+      ],
+      "stage1_seed": 511,
+      "lufs": -14.1,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Brazilian sertanejo and funk instrumental, 87 BPM, minor key, tight snare and tamborim groove, punchy kick, sliding bass, accordion-coloured keys and steel-string acoustic guitar, festive arena energy, a prominent kit, acoustic guitar and bass well forward carrying the arrangement, romantic, joyful and energetic",
+      "readout": {
+        "bpm": 87.32,
+        "mode": "minor",
+        "instruments": [
+          "drums",
+          "guitar",
+          "bass"
+        ],
+        "moods": [
+          "love",
+          "happy",
+          "energetic"
+        ]
+      },
+      "heard": [
+        "riq tambourine"
+      ],
+      "built_as": "BR-03",
+      "nearest5": [
+        "BR-01",
+        "BR-16",
+        "BR-13",
+        "MX-12",
+        "BR-14"
+      ]
+    },
+    {
+      "id": "BR-16",
+      "region": "BR",
+      "file": "audio/BR-16.mp3",
+      "duration_s": 118.52,
+      "title": "Chorando na Cerveja",
+      "artist": "Poeira Azul Sessions",
+      "mirrors_rank": 5,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        112
+      ],
+      "stage1_seed": 111,
+      "lufs": -14.3,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Brazilian sertanejo and funk instrumental, 87 BPM, minor key, tight snare and tamborim groove, punchy kick, sliding bass, accordion-coloured keys and steel-string acoustic guitar, festive arena energy, a prominent kit, acoustic guitar and bass well forward carrying the arrangement, romantic, joyful and energetic",
+      "readout": {
+        "bpm": 87.32,
+        "mode": "minor",
+        "instruments": [
+          "drums",
+          "guitar",
+          "bass"
+        ],
+        "moods": [
+          "love",
+          "happy",
+          "energetic"
+        ]
+      },
+      "heard": [
+        "riq tambourine"
+      ],
+      "built_as": "BR-04",
+      "nearest5": [
+        "BR-14",
+        "BR-01",
+        "CO-10",
+        "CO-16",
+        "CV-09"
+      ]
+    },
+    {
+      "id": "MX-13",
+      "region": "MX",
+      "file": "audio/MX-13.mp3",
+      "duration_s": 118.84,
+      "title": "Corazon de Metrobus",
+      "artist": "Los Faroles de Tepito Trio",
+      "mirrors_rank": 4,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        212
+      ],
+      "stage1_seed": 211,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Mexican regional instrumental, norteno and corridos tumbados, 129 BPM, major key, bajo sexto and nylon-string requinto lines, tuba and sousaphone bass walking under the beat, snare and tambora shuffle, accordion swells, close warm mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, romantic, energetic and joyful",
+      "readout": {
+        "bpm": 129.2,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "love",
+          "energetic",
+          "happy"
+        ]
+      },
+      "heard": [
+        "timbales",
+        "bajo sexto"
+      ],
+      "built_as": "MX-01",
+      "nearest5": [
+        "MX-02",
+        "CO-07",
+        "MX-03",
+        "CO-08",
+        "MX-10"
+      ]
+    },
+    {
+      "id": "MX-14",
+      "region": "MX",
+      "file": "audio/MX-14.mp3",
+      "duration_s": 119.36,
+      "title": "Cumbia del Tianguis",
+      "artist": "Iztapalapa Band",
+      "mirrors_rank": 1,
+      "mirrors_cities": 3,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        512
+      ],
+      "stage1_seed": 511,
+      "lufs": -14.3,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Mexican regional instrumental, norteno and corridos tumbados, 129 BPM, major key, bajo sexto and nylon-string requinto lines, tuba and sousaphone bass walking under the beat, snare and tambora shuffle, accordion swells, close warm mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, romantic, energetic and joyful",
+      "readout": {
+        "bpm": 129.2,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "love",
+          "energetic",
+          "happy"
+        ]
+      },
+      "heard": [
+        "timbales",
+        "bajo sexto"
+      ],
+      "built_as": "MX-02",
+      "nearest5": [
+        "MX-16",
+        "BR-13",
+        "CO-16",
+        "CV-09",
+        "CO-05"
+      ]
+    },
+    {
+      "id": "MX-15",
+      "region": "MX",
+      "file": "audio/MX-15.mp3",
+      "duration_s": 118.8,
+      "title": "Cumbia del Metrobus",
+      "artist": "Tianguis Band",
+      "mirrors_rank": 2,
+      "mirrors_cities": 2,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        312
+      ],
+      "stage1_seed": 311,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Mexican regional instrumental, norteno and corridos tumbados, 129 BPM, major key, bajo sexto and nylon-string requinto lines, tuba and sousaphone bass walking under the beat, snare and tambora shuffle, accordion swells, close warm mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, romantic, energetic and joyful",
+      "readout": {
+        "bpm": 129.2,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "love",
+          "energetic",
+          "happy"
+        ]
+      },
+      "heard": [
+        "timbales",
+        "bajo sexto"
+      ],
+      "built_as": "MX-03",
+      "nearest5": [
+        "MX-10",
+        "MX-04",
+        "CV-03",
+        "MX-03",
+        "CV-02"
+      ]
+    },
+    {
+      "id": "MX-16",
+      "region": "MX",
+      "file": "audio/MX-16.mp3",
+      "duration_s": 118.94,
+      "title": "Corazon de Noche",
+      "artist": "Los Faroles de Tepito Choir",
+      "mirrors_rank": 3,
+      "mirrors_cities": 3,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        612
+      ],
+      "stage1_seed": 611,
+      "lufs": -14.4,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Mexican regional instrumental, norteno and corridos tumbados, 129 BPM, major key, bajo sexto and nylon-string requinto lines, tuba and sousaphone bass walking under the beat, snare and tambora shuffle, accordion swells, close warm mix, a prominent kit, bass well forward and synth-led textures carrying the arrangement, romantic, energetic and joyful",
+      "readout": {
+        "bpm": 129.2,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "love",
+          "energetic",
+          "happy"
+        ]
+      },
+      "heard": [
+        "timbales",
+        "bajo sexto"
+      ],
+      "built_as": "MX-04",
+      "nearest5": [
+        "MX-14",
+        "BR-13",
+        "CV-09",
+        "BR-08",
+        "MX-07"
+      ]
+    },
+    {
+      "id": "US-13",
+      "region": "US",
+      "file": "audio/US-13.mp3",
+      "duration_s": 131.08,
+      "title": "Porch Light Again",
+      "artist": "Palmdale Pickup Lamplight",
+      "mirrors_rank": 5,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        112
+      ],
+      "stage1_seed": 111,
+      "lufs": -14.1,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "US chart instrumental, country-pop with a hip-hop backbeat, 92 BPM, major key, strummed acoustic guitar and slide electric, upright-feel bass, laid-back kit with rim clicks and finger snaps, warm piano pads, roomy radio mix, a prominent kit, electric guitar and acoustic guitar carrying the arrangement, joyful, romantic and energetic",
+      "readout": {
+        "bpm": 91.57,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "electricguitar",
+          "acousticguitar"
+        ],
+        "moods": [
+          "happy",
+          "love",
+          "energetic"
+        ]
+      },
+      "heard": [],
+      "built_as": "US-01",
+      "nearest5": [
+        "US-14",
+        "US-16",
+        "IS-07",
+        "US-15",
+        "US-05"
+      ]
+    },
+    {
+      "id": "US-14",
+      "region": "US",
+      "file": "audio/US-14.mp3",
+      "duration_s": 129.5,
+      "title": "Porch Light Sunday",
+      "artist": "Dustbowl Avenue Union",
+      "mirrors_rank": 1,
+      "mirrors_cities": 14,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        312
+      ],
+      "stage1_seed": 311,
+      "lufs": -14.0,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "US chart instrumental, country-pop with a hip-hop backbeat, 92 BPM, major key, strummed acoustic guitar and slide electric, upright-feel bass, laid-back kit with rim clicks and finger snaps, warm piano pads, roomy radio mix, a prominent kit, electric guitar and acoustic guitar carrying the arrangement, joyful, romantic and energetic",
+      "readout": {
+        "bpm": 91.57,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "electricguitar",
+          "acousticguitar"
+        ],
+        "moods": [
+          "happy",
+          "love",
+          "energetic"
+        ]
+      },
+      "heard": [],
+      "built_as": "US-02",
+      "nearest5": [
+        "US-13",
+        "US-16",
+        "IS-07",
+        "US-07",
+        "US-08"
+      ]
+    },
+    {
+      "id": "US-15",
+      "region": "US",
+      "file": "audio/US-15.mp3",
+      "duration_s": 118.2,
+      "title": "Dust on the Tailgate",
+      "artist": "Eastside Porchlight Union",
+      "mirrors_rank": 2,
+      "mirrors_cities": 3,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        412
+      ],
+      "stage1_seed": 411,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "US chart instrumental, country-pop with a hip-hop backbeat, 92 BPM, major key, strummed acoustic guitar and slide electric, upright-feel bass, laid-back kit with rim clicks and finger snaps, warm piano pads, roomy radio mix, a prominent kit, electric guitar and acoustic guitar carrying the arrangement, joyful, romantic and energetic",
+      "readout": {
+        "bpm": 91.57,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "electricguitar",
+          "acousticguitar"
+        ],
+        "moods": [
+          "happy",
+          "love",
+          "energetic"
+        ]
+      },
+      "heard": [],
+      "built_as": "US-03",
+      "nearest5": [
+        "US-06",
+        "US-05",
+        "IS-06",
+        "MY-14",
+        "US-16"
+      ]
+    },
+    {
+      "id": "US-16",
+      "region": "US",
+      "file": "audio/US-16.mp3",
+      "duration_s": 131.64,
+      "title": "Two Lane Home",
+      "artist": "Palmdale Pickup Collective",
+      "mirrors_rank": 3,
+      "mirrors_cities": 15,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        612
+      ],
+      "stage1_seed": 611,
+      "lufs": -14.1,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "US chart instrumental, country-pop with a hip-hop backbeat, 92 BPM, major key, strummed acoustic guitar and slide electric, upright-feel bass, laid-back kit with rim clicks and finger snaps, warm piano pads, roomy radio mix, a prominent kit, electric guitar and acoustic guitar carrying the arrangement, joyful, romantic and energetic",
+      "readout": {
+        "bpm": 91.57,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "electricguitar",
+          "acousticguitar"
+        ],
+        "moods": [
+          "happy",
+          "love",
+          "energetic"
+        ]
+      },
+      "heard": [],
+      "built_as": "US-04",
+      "nearest5": [
+        "US-14",
+        "US-13",
+        "IE-05",
+        "PH-12",
+        "US-15"
+      ]
+    },
+    {
+      "id": "CO-13",
+      "region": "CO",
+      "file": "audio/CO-13.mp3",
+      "duration_s": 132.04,
+      "title": "Luz de Sabana",
+      "artist": "Sabana Sessions",
+      "mirrors_rank": 1,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        212
+      ],
+      "stage1_seed": 211,
+      "lufs": -14.4,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Colombian pop instrumental, 101 BPM, minor key, regional-Mexican-influenced groove with tuba-like bass, requinto guitar runs, accordion colour, soft percussion, sentimental mid-tempo sway, a prominent kit, bass well forward and synth-led textures carrying the arrangement, energetic, romantic and joyful",
+      "readout": {
+        "bpm": 101.33,
+        "mode": "minor",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "energetic",
+          "love",
+          "happy"
+        ]
+      },
+      "heard": [],
+      "built_as": "CO-01",
+      "nearest5": [
+        "CO-14",
+        "CO-16",
+        "CO-05",
+        "BR-11",
+        "BR-14"
+      ]
+    },
+    {
+      "id": "CO-14",
+      "region": "CO",
+      "file": "audio/CO-14.mp3",
+      "duration_s": 132.62,
+      "title": "Lluvia en Chapinero",
+      "artist": "Monserrate Trio",
+      "mirrors_rank": 3,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        612
+      ],
+      "stage1_seed": 611,
+      "lufs": -14.1,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Colombian pop instrumental, 101 BPM, minor key, regional-Mexican-influenced groove with tuba-like bass, requinto guitar runs, accordion colour, soft percussion, sentimental mid-tempo sway, a prominent kit, bass well forward and synth-led textures carrying the arrangement, energetic, romantic and joyful",
+      "readout": {
+        "bpm": 101.33,
+        "mode": "minor",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "energetic",
+          "love",
+          "happy"
+        ]
+      },
+      "heard": [],
+      "built_as": "CO-02",
+      "nearest5": [
+        "CO-13",
+        "CO-16",
+        "CO-09",
+        "CO-05",
+        "CO-11"
+      ]
+    },
+    {
+      "id": "CO-15",
+      "region": "CO",
+      "file": "audio/CO-15.mp3",
+      "duration_s": 115.94,
+      "title": "Luz de Oro",
+      "artist": "Usaquén Rooftop Crew",
+      "mirrors_rank": 4,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        512
+      ],
+      "stage1_seed": 511,
+      "lufs": -14.4,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Colombian pop instrumental, 101 BPM, minor key, regional-Mexican-influenced groove with tuba-like bass, requinto guitar runs, accordion colour, soft percussion, sentimental mid-tempo sway, a prominent kit, bass well forward and synth-led textures carrying the arrangement, energetic, romantic and joyful",
+      "readout": {
+        "bpm": 101.33,
+        "mode": "minor",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "energetic",
+          "love",
+          "happy"
+        ]
+      },
+      "heard": [],
+      "built_as": "CO-03",
+      "nearest5": [
+        "CO-09",
+        "CO-13",
+        "MX-09",
+        "CO-05",
+        "BR-09"
+      ]
+    },
+    {
+      "id": "CO-16",
+      "region": "CO",
+      "file": "audio/CO-16.mp3",
+      "duration_s": 132.06,
+      "title": "Noche en Azul",
+      "artist": "Cerros Set",
+      "mirrors_rank": 5,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        412
+      ],
+      "stage1_seed": 411,
+      "lufs": -14.3,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Colombian pop instrumental, 101 BPM, minor key, regional-Mexican-influenced groove with tuba-like bass, requinto guitar runs, accordion colour, soft percussion, sentimental mid-tempo sway, a prominent kit, bass well forward and synth-led textures carrying the arrangement, energetic, romantic and joyful",
+      "readout": {
+        "bpm": 101.33,
+        "mode": "minor",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "energetic",
+          "love",
+          "happy"
+        ]
+      },
+      "heard": [],
+      "built_as": "CO-04",
+      "nearest5": [
+        "CO-05",
+        "CO-11",
+        "CO-13",
+        "BR-11",
+        "MX-09"
+      ]
+    },
+    {
+      "id": "TW-13",
+      "region": "TW",
+      "file": "audio/TW-13.mp3",
+      "duration_s": 134.5,
+      "title": "Ye Wan De Hui Yi",
+      "artist": "Wenshan Cassette",
+      "mirrors_rank": 1,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        212
+      ],
+      "stage1_seed": 211,
+      "lufs": -14.1,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Mandopop and Taiwanese ballad-pop instrumental, with a K-pop crossover edge, 129 BPM, minor key, piano and warm string pad, clean electric guitar, round bass, crisp programmed kit, occasional bright synth stabs, polished ballad-into-chorus lift, glossy Mandopop mix, synth-led textures, bass well forward and a prominent kit carrying the arrangement, joyful, energetic and deep",
+      "readout": {
+        "bpm": 129.2,
+        "mode": "minor",
+        "instruments": [
+          "synthesizer",
+          "bass",
+          "drums"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "deep"
+        ]
+      },
+      "heard": [],
+      "built_as": "TW-01",
+      "nearest5": [
+        "VN-02",
+        "TW-16",
+        "TW-15",
+        "VN-04",
+        "SE-12"
+      ]
+    },
+    {
+      "id": "TW-14",
+      "region": "TW",
+      "file": "audio/TW-14.mp3",
+      "duration_s": 116.54,
+      "title": "Xia Tian De Xin Tiao",
+      "artist": "Tamsui Hebin Collective",
+      "mirrors_rank": 3,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        312
+      ],
+      "stage1_seed": 311,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Mandopop and Taiwanese ballad-pop instrumental, with a K-pop crossover edge, 129 BPM, minor key, piano and warm string pad, clean electric guitar, round bass, crisp programmed kit, occasional bright synth stabs, polished ballad-into-chorus lift, glossy Mandopop mix, synth-led textures, bass well forward and a prominent kit carrying the arrangement, joyful, energetic and deep",
+      "readout": {
+        "bpm": 129.2,
+        "mode": "minor",
+        "instruments": [
+          "synthesizer",
+          "bass",
+          "drums"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "deep"
+        ]
+      },
+      "heard": [],
+      "built_as": "TW-02",
+      "nearest5": [
+        "TW-16",
+        "VN-03",
+        "VN-01",
+        "SE-12",
+        "VN-04"
+      ]
+    },
+    {
+      "id": "TW-15",
+      "region": "TW",
+      "file": "audio/TW-15.mp3",
+      "duration_s": 120.0,
+      "title": "Feng Chui Lu Kou",
+      "artist": "Ximending Band",
+      "mirrors_rank": 4,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        412
+      ],
+      "stage1_seed": 411,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Mandopop and Taiwanese ballad-pop instrumental, with a K-pop crossover edge, 129 BPM, minor key, piano and warm string pad, clean electric guitar, round bass, crisp programmed kit, occasional bright synth stabs, polished ballad-into-chorus lift, glossy Mandopop mix, synth-led textures, bass well forward and a prominent kit carrying the arrangement, joyful, energetic and deep",
+      "readout": {
+        "bpm": 129.2,
+        "mode": "minor",
+        "instruments": [
+          "synthesizer",
+          "bass",
+          "drums"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "deep"
+        ]
+      },
+      "heard": [],
+      "built_as": "TW-03",
+      "nearest5": [
+        "TW-16",
+        "VN-04",
+        "VN-03",
+        "VN-01",
+        "SE-12"
+      ]
+    },
+    {
+      "id": "TW-16",
+      "region": "TW",
+      "file": "audio/TW-16.mp3",
+      "duration_s": 134.42,
+      "title": "Meng Li De Cheng Shi",
+      "artist": "Jiufen Circuit",
+      "mirrors_rank": 5,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        612
+      ],
+      "stage1_seed": 611,
+      "lufs": -14.0,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Mandopop and Taiwanese ballad-pop instrumental, with a K-pop crossover edge, 129 BPM, minor key, piano and warm string pad, clean electric guitar, round bass, crisp programmed kit, occasional bright synth stabs, polished ballad-into-chorus lift, glossy Mandopop mix, synth-led textures, bass well forward and a prominent kit carrying the arrangement, joyful, energetic and deep",
+      "readout": {
+        "bpm": 129.2,
+        "mode": "minor",
+        "instruments": [
+          "synthesizer",
+          "bass",
+          "drums"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "deep"
+        ]
+      },
+      "heard": [],
+      "built_as": "TW-04",
+      "nearest5": [
+        "VN-03",
+        "SE-12",
+        "VN-01",
+        "TW-15",
+        "TW-14"
+      ]
+    },
+    {
+      "id": "MY-13",
+      "region": "MY",
+      "file": "audio/MY-13.mp3",
+      "duration_s": 127.42,
+      "title": "Hujan Di Impian",
+      "artist": "Brickfields Trio",
+      "mirrors_rank": 1,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        212
+      ],
+      "stage1_seed": 211,
+      "lufs": -14.2,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Malay-language chart pop instrumental, with a dangdut-adjacent groove and a Western pop crossover, 101 BPM, major key, warm rounded bass, gently swung kick-and-snare, plucked acoustic guitar, soft keys, light hand percussion, easy mid-tempo sway, clean radio mix, acoustic guitar, a prominent kit and piano carrying the arrangement, romantic, joyful and melodic",
+      "readout": {
+        "bpm": 101.33,
+        "mode": "major",
+        "instruments": [
+          "guitar",
+          "drums",
+          "piano"
+        ],
+        "moods": [
+          "love",
+          "happy",
+          "melodic"
+        ]
+      },
+      "heard": [],
+      "built_as": "MY-01",
+      "nearest5": [
+        "MY-06",
+        "CO-07",
+        "MY-08",
+        "GR-06",
+        "MX-13"
+      ]
+    },
+    {
+      "id": "MY-14",
+      "region": "MY",
+      "file": "audio/MY-14.mp3",
+      "duration_s": 118.14,
+      "title": "Hujan Di Bahagia",
+      "artist": "Kelana Jaya Yard Sessions",
+      "mirrors_rank": 3,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        412
+      ],
+      "stage1_seed": 411,
+      "lufs": -14.4,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Malay-language chart pop instrumental, with a dangdut-adjacent groove and a Western pop crossover, 101 BPM, major key, warm rounded bass, gently swung kick-and-snare, plucked acoustic guitar, soft keys, light hand percussion, easy mid-tempo sway, clean radio mix, acoustic guitar, a prominent kit and piano carrying the arrangement, romantic, joyful and melodic",
+      "readout": {
+        "bpm": 101.33,
+        "mode": "major",
+        "instruments": [
+          "guitar",
+          "drums",
+          "piano"
+        ],
+        "moods": [
+          "love",
+          "happy",
+          "melodic"
+        ]
+      },
+      "heard": [],
+      "built_as": "MY-02",
+      "nearest5": [
+        "GR-12",
+        "GR-10",
+        "MY-16",
+        "IS-06",
+        "GR-09"
+      ]
+    },
+    {
+      "id": "MY-15",
+      "region": "MY",
+      "file": "audio/MY-15.mp3",
+      "duration_s": 118.5,
+      "title": "Hujan Di Bayangan",
+      "artist": "Bukit Bintang Union",
+      "mirrors_rank": 4,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        112
+      ],
+      "stage1_seed": 111,
+      "lufs": -14.3,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Malay-language chart pop instrumental, with a dangdut-adjacent groove and a Western pop crossover, 101 BPM, major key, warm rounded bass, gently swung kick-and-snare, plucked acoustic guitar, soft keys, light hand percussion, easy mid-tempo sway, clean radio mix, acoustic guitar, a prominent kit and piano carrying the arrangement, romantic, joyful and melodic",
+      "readout": {
+        "bpm": 101.33,
+        "mode": "major",
+        "instruments": [
+          "guitar",
+          "drums",
+          "piano"
+        ],
+        "moods": [
+          "love",
+          "happy",
+          "melodic"
+        ]
+      },
+      "heard": [],
+      "built_as": "MY-03",
+      "nearest5": [
+        "GR-08",
+        "MY-14",
+        "MY-16",
+        "GR-12",
+        "BR-09"
+      ]
+    },
+    {
+      "id": "MY-16",
+      "region": "MY",
+      "file": "audio/MY-16.mp3",
+      "duration_s": 132.0,
+      "title": "Malam Ini Senja",
+      "artist": "Ampang Jaya Radio",
+      "mirrors_rank": 2,
+      "mirrors_cities": 2,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        312
+      ],
+      "stage1_seed": 311,
+      "lufs": -14.2,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Malay-language chart pop instrumental, with a dangdut-adjacent groove and a Western pop crossover, 101 BPM, major key, warm rounded bass, gently swung kick-and-snare, plucked acoustic guitar, soft keys, light hand percussion, easy mid-tempo sway, clean radio mix, acoustic guitar, a prominent kit and piano carrying the arrangement, romantic, joyful and melodic",
+      "readout": {
+        "bpm": 101.33,
+        "mode": "major",
+        "instruments": [
+          "guitar",
+          "drums",
+          "piano"
+        ],
+        "moods": [
+          "love",
+          "happy",
+          "melodic"
+        ]
+      },
+      "heard": [],
+      "built_as": "MY-04",
+      "nearest5": [
+        "MY-14",
+        "GR-12",
+        "NZ-12",
+        "IS-05",
+        "GR-08"
+      ]
+    },
+    {
+      "id": "DE-13",
+      "region": "DE",
+      "file": "audio/DE-13.mp3",
+      "duration_s": 134.5,
+      "title": "Strasse der Berlin",
+      "artist": "Friedrichshain Cassette",
+      "mirrors_rank": 5,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        612
+      ],
+      "stage1_seed": 611,
+      "lufs": -13.9,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "German-language rap chart instrumental, with an Afro-pop and Turkish-German crossover current, 120 BPM, minor key, deep 808 bass, trap-programmed hi-hats and snare, dark synth pads, plucked oud-adjacent melody line, warm percussion, moody urban-pop groove, glossy modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, energetic, joyful and romantic",
+      "readout": {
+        "bpm": 120.19,
+        "mode": "minor",
+        "instruments": [
+          "synthesizer",
+          "drums",
+          "bass"
+        ],
+        "moods": [
+          "energetic",
+          "happy",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "DE-01",
+      "nearest5": [
+        "DE-15",
+        "DE-04",
+        "DE-14",
+        "FR-04",
+        "DE-02"
+      ]
+    },
+    {
+      "id": "DE-14",
+      "region": "DE",
+      "file": "audio/DE-14.mp3",
+      "duration_s": 114.64,
+      "title": "Herz von Traum",
+      "artist": "Spree Ufer Night Bus",
+      "mirrors_rank": 1,
+      "mirrors_cities": 15,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        512
+      ],
+      "stage1_seed": 511,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "German-language rap chart instrumental, with an Afro-pop and Turkish-German crossover current, 120 BPM, minor key, deep 808 bass, trap-programmed hi-hats and snare, dark synth pads, plucked oud-adjacent melody line, warm percussion, moody urban-pop groove, glossy modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, energetic, joyful and romantic",
+      "readout": {
+        "bpm": 120.19,
+        "mode": "minor",
+        "instruments": [
+          "synthesizer",
+          "drums",
+          "bass"
+        ],
+        "moods": [
+          "energetic",
+          "happy",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "DE-02",
+      "nearest5": [
+        "DE-15",
+        "DE-02",
+        "SE-16",
+        "DE-13",
+        "PL-08"
+      ]
+    },
+    {
+      "id": "DE-15",
+      "region": "DE",
+      "file": "audio/DE-15.mp3",
+      "duration_s": 134.0,
+      "title": "Nacht in Sternenlicht",
+      "artist": "Hackescher Hof Circuit",
+      "mirrors_rank": 2,
+      "mirrors_cities": 6,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        112
+      ],
+      "stage1_seed": 111,
+      "lufs": -14.3,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "German-language rap chart instrumental, with an Afro-pop and Turkish-German crossover current, 120 BPM, minor key, deep 808 bass, trap-programmed hi-hats and snare, dark synth pads, plucked oud-adjacent melody line, warm percussion, moody urban-pop groove, glossy modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, energetic, joyful and romantic",
+      "readout": {
+        "bpm": 120.19,
+        "mode": "minor",
+        "instruments": [
+          "synthesizer",
+          "drums",
+          "bass"
+        ],
+        "moods": [
+          "energetic",
+          "happy",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "DE-03",
+      "nearest5": [
+        "DE-14",
+        "DE-02",
+        "DE-13",
+        "DE-04",
+        "DE-16"
+      ]
+    },
+    {
+      "id": "DE-16",
+      "region": "DE",
+      "file": "audio/DE-16.mp3",
+      "duration_s": 116.62,
+      "title": "Herz von Freiheit",
+      "artist": "Friedrichshain Trio",
+      "mirrors_rank": 3,
+      "mirrors_cities": 14,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        312
+      ],
+      "stage1_seed": 311,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "German-language rap chart instrumental, with an Afro-pop and Turkish-German crossover current, 120 BPM, minor key, deep 808 bass, trap-programmed hi-hats and snare, dark synth pads, plucked oud-adjacent melody line, warm percussion, moody urban-pop groove, glossy modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, energetic, joyful and romantic",
+      "readout": {
+        "bpm": 120.19,
+        "mode": "minor",
+        "instruments": [
+          "synthesizer",
+          "drums",
+          "bass"
+        ],
+        "moods": [
+          "energetic",
+          "happy",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "DE-04",
+      "nearest5": [
+        "DE-15",
+        "DE-04",
+        "EG-05",
+        "INIXC-07",
+        "NL-03"
+      ]
+    },
+    {
+      "id": "FR-13",
+      "region": "FR",
+      "file": "audio/FR-13.mp3",
+      "duration_s": 129.08,
+      "title": "Ete a Soleil",
+      "artist": "Marais Soir Night Bus",
+      "mirrors_rank": 1,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        612
+      ],
+      "stage1_seed": 611,
+      "lufs": -14.1,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "French-language rap and hip-hop chart instrumental, with an amapiano-adjacent South African crossover current, 129 BPM, minor key, deep sub bass, log-drum-adjacent low end, trap hi-hat rolls, dark piano and synth stabs, plucked guitar accents, moody urban-pop groove, glossy modern mix, bass well forward, a prominent kit and synth-led textures carrying the arrangement, romantic, energetic and deep",
+      "readout": {
+        "bpm": 129.2,
+        "mode": "minor",
+        "instruments": [
+          "bass",
+          "drums",
+          "synthesizer"
+        ],
+        "moods": [
+          "love",
+          "energetic",
+          "deep"
+        ]
+      },
+      "heard": [],
+      "built_as": "FR-01",
+      "nearest5": [
+        "FR-04",
+        "JM-06",
+        "DE-13",
+        "PL-09",
+        "FR-15"
+      ]
+    },
+    {
+      "id": "FR-14",
+      "region": "FR",
+      "file": "audio/FR-14.mp3",
+      "duration_s": 119.08,
+      "title": "Rue du Minuit",
+      "artist": "Montmartre Cassette",
+      "mirrors_rank": 2,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        212
+      ],
+      "stage1_seed": 211,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "French-language rap and hip-hop chart instrumental, with an amapiano-adjacent South African crossover current, 129 BPM, minor key, deep sub bass, log-drum-adjacent low end, trap hi-hat rolls, dark piano and synth stabs, plucked guitar accents, moody urban-pop groove, glossy modern mix, bass well forward, a prominent kit and synth-led textures carrying the arrangement, romantic, energetic and deep",
+      "readout": {
+        "bpm": 129.2,
+        "mode": "minor",
+        "instruments": [
+          "bass",
+          "drums",
+          "synthesizer"
+        ],
+        "moods": [
+          "love",
+          "energetic",
+          "deep"
+        ]
+      },
+      "heard": [],
+      "built_as": "FR-02",
+      "nearest5": [
+        "FR-15",
+        "FR-03",
+        "FR-04",
+        "FR-10",
+        "DE-04"
+      ]
+    },
+    {
+      "id": "FR-15",
+      "region": "FR",
+      "file": "audio/FR-15.mp3",
+      "duration_s": 119.08,
+      "title": "Danse a Quartier",
+      "artist": "Bastille Band",
+      "mirrors_rank": 3,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        112
+      ],
+      "stage1_seed": 111,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "French-language rap and hip-hop chart instrumental, with an amapiano-adjacent South African crossover current, 129 BPM, minor key, deep sub bass, log-drum-adjacent low end, trap hi-hat rolls, dark piano and synth stabs, plucked guitar accents, moody urban-pop groove, glossy modern mix, bass well forward, a prominent kit and synth-led textures carrying the arrangement, romantic, energetic and deep",
+      "readout": {
+        "bpm": 129.2,
+        "mode": "minor",
+        "instruments": [
+          "bass",
+          "drums",
+          "synthesizer"
+        ],
+        "moods": [
+          "love",
+          "energetic",
+          "deep"
+        ]
+      },
+      "heard": [],
+      "built_as": "FR-03",
+      "nearest5": [
+        "FR-16",
+        "FR-14",
+        "PL-09",
+        "FR-04",
+        "DE-08"
+      ]
+    },
+    {
+      "id": "FR-16",
+      "region": "FR",
+      "file": "audio/FR-16.mp3",
+      "duration_s": 119.42,
+      "title": "Rue du Faubourg",
+      "artist": "Republique Yard Sessions",
+      "mirrors_rank": 4,
+      "mirrors_cities": 9,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        312
+      ],
+      "stage1_seed": 311,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "French-language rap and hip-hop chart instrumental, with an amapiano-adjacent South African crossover current, 129 BPM, minor key, deep sub bass, log-drum-adjacent low end, trap hi-hat rolls, dark piano and synth stabs, plucked guitar accents, moody urban-pop groove, glossy modern mix, bass well forward, a prominent kit and synth-led textures carrying the arrangement, romantic, energetic and deep",
+      "readout": {
+        "bpm": 129.2,
+        "mode": "minor",
+        "instruments": [
+          "bass",
+          "drums",
+          "synthesizer"
+        ],
+        "moods": [
+          "love",
+          "energetic",
+          "deep"
+        ]
+      },
+      "heard": [],
+      "built_as": "FR-04",
+      "nearest5": [
+        "INMAA-04",
+        "MA-09",
+        "EG-11",
+        "DE-06",
+        "FR-15"
+      ]
+    },
+    {
+      "id": "IT-13",
+      "region": "IT",
+      "file": "audio/IT-13.mp3",
+      "duration_s": 128.5,
+      "title": "Estate a Milano",
+      "artist": "Sempione Choir",
+      "mirrors_rank": 2,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        212
+      ],
+      "stage1_seed": 211,
+      "lufs": -14.2,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Italian chart pop instrumental, with a hip-hop/rap crossover current, 126 BPM, major key, bright synth-pop chords, punchy programmed kit, warm rounded bass, trap hi-hat accents, light guitar strum, glossy radio-pop lift, polished modern mix, a prominent kit, bass well forward and electric guitar carrying the arrangement, romantic, energetic and tender",
+      "readout": {
+        "bpm": 126.05,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "bass",
+          "electricguitar"
+        ],
+        "moods": [
+          "love",
+          "energetic",
+          "ballad"
+        ]
+      },
+      "heard": [],
+      "built_as": "IT-01",
+      "nearest5": [
+        "GH-10",
+        "IT-08",
+        "DO-06",
+        "AO-08",
+        "CA-10"
+      ]
+    },
+    {
+      "id": "IT-14",
+      "region": "IT",
+      "file": "audio/IT-14.mp3",
+      "duration_s": 119.12,
+      "title": "Ballo a Vento",
+      "artist": "Corso Como Set",
+      "mirrors_rank": 3,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        412
+      ],
+      "stage1_seed": 411,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Italian chart pop instrumental, with a hip-hop/rap crossover current, 126 BPM, major key, bright synth-pop chords, punchy programmed kit, warm rounded bass, trap hi-hat accents, light guitar strum, glossy radio-pop lift, polished modern mix, a prominent kit, bass well forward and electric guitar carrying the arrangement, romantic, energetic and tender",
+      "readout": {
+        "bpm": 126.05,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "bass",
+          "electricguitar"
+        ],
+        "moods": [
+          "love",
+          "energetic",
+          "ballad"
+        ]
+      },
+      "heard": [],
+      "built_as": "IT-02",
+      "nearest5": [
+        "UG-04",
+        "IT-16",
+        "UG-11",
+        "GB-10",
+        "ID-04"
+      ]
+    },
+    {
+      "id": "IT-15",
+      "region": "IT",
+      "file": "audio/IT-15.mp3",
+      "duration_s": 132.74,
+      "title": "Via del Milano",
+      "artist": "Sempione Sessions",
+      "mirrors_rank": 5,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        512
+      ],
+      "stage1_seed": 511,
+      "lufs": -14.2,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Italian chart pop instrumental, with a hip-hop/rap crossover current, 126 BPM, major key, bright synth-pop chords, punchy programmed kit, warm rounded bass, trap hi-hat accents, light guitar strum, glossy radio-pop lift, polished modern mix, a prominent kit, bass well forward and electric guitar carrying the arrangement, romantic, energetic and tender",
+      "readout": {
+        "bpm": 126.05,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "bass",
+          "electricguitar"
+        ],
+        "moods": [
+          "love",
+          "energetic",
+          "ballad"
+        ]
+      },
+      "heard": [],
+      "built_as": "IT-03",
+      "nearest5": [
+        "SE-03",
+        "IT-04",
+        "IT-01",
+        "IT-03",
+        "IT-05"
+      ]
+    },
+    {
+      "id": "IT-16",
+      "region": "IT",
+      "file": "audio/IT-16.mp3",
+      "duration_s": 118.14,
+      "title": "Via del Vento",
+      "artist": "Sempione Band",
+      "mirrors_rank": 1,
+      "mirrors_cities": 14,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        112
+      ],
+      "stage1_seed": 111,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Italian chart pop instrumental, with a hip-hop/rap crossover current, 126 BPM, major key, bright synth-pop chords, punchy programmed kit, warm rounded bass, trap hi-hat accents, light guitar strum, glossy radio-pop lift, polished modern mix, a prominent kit, bass well forward and electric guitar carrying the arrangement, romantic, energetic and tender",
+      "readout": {
+        "bpm": 126.05,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "bass",
+          "electricguitar"
+        ],
+        "moods": [
+          "love",
+          "energetic",
+          "ballad"
+        ]
+      },
+      "heard": [],
+      "built_as": "IT-04",
+      "nearest5": [
+        "MA-02",
+        "IT-14",
+        "IT-06",
+        "MA-03",
+        "IT-01"
+      ]
+    },
+    {
+      "id": "SE-13",
+      "region": "SE",
+      "file": "audio/SE-13.mp3",
+      "duration_s": 125.28,
+      "title": "Natt i Midnatt",
+      "artist": "Fjallgatan Set",
+      "mirrors_rank": 5,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        212
+      ],
+      "stage1_seed": 211,
+      "lufs": -14.1,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Swedish chart pop instrumental, mostly K-pop and other global chart hits, with a Swedish hip-hop/rap current, 115 BPM, major key, glossy Scandi-pop synths, deep 808 bass, trap hi-hat rolls, bright programmed kit, polished Scandi-pop lift, modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, joyful, energetic and romantic",
+      "readout": {
+        "bpm": 114.84,
+        "mode": "major",
+        "instruments": [
+          "synthesizer",
+          "drums",
+          "bass"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "SE-01",
+      "nearest5": [
+        "NL-03",
+        "NL-09",
+        "NL-12",
+        "CZ-06",
+        "SG-01"
+      ]
+    },
+    {
+      "id": "SE-14",
+      "region": "SE",
+      "file": "audio/SE-14.mp3",
+      "duration_s": 132.3,
+      "title": "Ljus fran Stockholm",
+      "artist": "Skanstull Radio",
+      "mirrors_rank": 1,
+      "mirrors_cities": 15,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        112
+      ],
+      "stage1_seed": 111,
+      "lufs": -14.2,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Swedish chart pop instrumental, mostly K-pop and other global chart hits, with a Swedish hip-hop/rap current, 115 BPM, major key, glossy Scandi-pop synths, deep 808 bass, trap hi-hat rolls, bright programmed kit, polished Scandi-pop lift, modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, joyful, energetic and romantic",
+      "readout": {
+        "bpm": 114.84,
+        "mode": "major",
+        "instruments": [
+          "synthesizer",
+          "drums",
+          "bass"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "SE-02",
+      "nearest5": [
+        "EG-05",
+        "NL-09",
+        "SE-01",
+        "SE-15",
+        "SE-16"
+      ]
+    },
+    {
+      "id": "SE-15",
+      "region": "SE",
+      "file": "audio/SE-15.mp3",
+      "duration_s": 131.7,
+      "title": "Sommar i Stockholm",
+      "artist": "Sodermalm Lamplight",
+      "mirrors_rank": 2,
+      "mirrors_cities": 14,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        312
+      ],
+      "stage1_seed": 311,
+      "lufs": -14.2,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Swedish chart pop instrumental, mostly K-pop and other global chart hits, with a Swedish hip-hop/rap current, 115 BPM, major key, glossy Scandi-pop synths, deep 808 bass, trap hi-hat rolls, bright programmed kit, polished Scandi-pop lift, modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, joyful, energetic and romantic",
+      "readout": {
+        "bpm": 114.84,
+        "mode": "major",
+        "instruments": [
+          "synthesizer",
+          "drums",
+          "bass"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "SE-03",
+      "nearest5": [
+        "SE-01",
+        "SE-13",
+        "SE-14",
+        "TR-01",
+        "NL-09"
+      ]
+    },
+    {
+      "id": "SE-16",
+      "region": "SE",
+      "file": "audio/SE-16.mp3",
+      "duration_s": 117.44,
+      "title": "Gatan i Sol",
+      "artist": "Gamla Stan Rooftop Crew",
+      "mirrors_rank": 3,
+      "mirrors_cities": 6,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        412
+      ],
+      "stage1_seed": 411,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Swedish chart pop instrumental, mostly K-pop and other global chart hits, with a Swedish hip-hop/rap current, 115 BPM, major key, glossy Scandi-pop synths, deep 808 bass, trap hi-hat rolls, bright programmed kit, polished Scandi-pop lift, modern mix, synth-led textures, a prominent kit and bass well forward carrying the arrangement, joyful, energetic and romantic",
+      "readout": {
+        "bpm": 114.84,
+        "mode": "major",
+        "instruments": [
+          "synthesizer",
+          "drums",
+          "bass"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "SE-04",
+      "nearest5": [
+        "NL-09",
+        "DE-14",
+        "SE-04",
+        "RS-08",
+        "EG-05"
+      ]
+    },
+    {
+      "id": "SG-13",
+      "region": "SG",
+      "file": "audio/SG-13.mp3",
+      "duration_s": 133.52,
+      "title": "Cahaya Tengah Malam",
+      "artist": "Tanjong Pagar Union",
+      "mirrors_rank": 2,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        512
+      ],
+      "stage1_seed": 511,
+      "lufs": -14.1,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Singapore chart pop instrumental, mostly K-pop and other global chart hits, with a Cantopop/HK-pop crossover current, 137 BPM, major key, glossy programmed kit, bright synth hooks, punchy bass, light Cantopop string touches, big polished pop-chorus lift, a prominent kit, bass well forward and synth-led textures carrying the arrangement, joyful, energetic and romantic",
+      "readout": {
+        "bpm": 136.85,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "SG-01",
+      "nearest5": [
+        "SG-15",
+        "SG-14",
+        "SG-16",
+        "RO-04",
+        "SG-06"
+      ]
+    },
+    {
+      "id": "SG-14",
+      "region": "SG",
+      "file": "audio/SG-14.mp3",
+      "duration_s": 118.44,
+      "title": "Musim Panas di Tengah Malam",
+      "artist": "Chinatown Point Yard Sessions",
+      "mirrors_rank": 3,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        412
+      ],
+      "stage1_seed": 411,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Singapore chart pop instrumental, mostly K-pop and other global chart hits, with a Cantopop/HK-pop crossover current, 137 BPM, major key, glossy programmed kit, bright synth hooks, punchy bass, light Cantopop string touches, big polished pop-chorus lift, a prominent kit, bass well forward and synth-led textures carrying the arrangement, joyful, energetic and romantic",
+      "readout": {
+        "bpm": 136.85,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "SG-02",
+      "nearest5": [
+        "SG-15",
+        "SG-13",
+        "SG-16",
+        "RO-04",
+        "NL-09"
+      ]
+    },
+    {
+      "id": "SG-15",
+      "region": "SG",
+      "file": "audio/SG-15.mp3",
+      "duration_s": 132.66,
+      "title": "Jalan Matahari",
+      "artist": "Haji Lane Cassette",
+      "mirrors_rank": 4,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        212
+      ],
+      "stage1_seed": 211,
+      "lufs": -14.0,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Singapore chart pop instrumental, mostly K-pop and other global chart hits, with a Cantopop/HK-pop crossover current, 137 BPM, major key, glossy programmed kit, bright synth hooks, punchy bass, light Cantopop string touches, big polished pop-chorus lift, a prominent kit, bass well forward and synth-led textures carrying the arrangement, joyful, energetic and romantic",
+      "readout": {
+        "bpm": 136.85,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "SG-03",
+      "nearest5": [
+        "SG-13",
+        "SG-14",
+        "SG-16",
+        "SG-06",
+        "NL-11"
+      ]
+    },
+    {
+      "id": "SG-16",
+      "region": "SG",
+      "file": "audio/SG-16.mp3",
+      "duration_s": 132.66,
+      "title": "Cahaya Kampung",
+      "artist": "Katong Senja Rooftop Crew",
+      "mirrors_rank": 1,
+      "mirrors_cities": 2,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        612
+      ],
+      "stage1_seed": 611,
+      "lufs": -14.3,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Singapore chart pop instrumental, mostly K-pop and other global chart hits, with a Cantopop/HK-pop crossover current, 137 BPM, major key, glossy programmed kit, bright synth hooks, punchy bass, light Cantopop string touches, big polished pop-chorus lift, a prominent kit, bass well forward and synth-led textures carrying the arrangement, joyful, energetic and romantic",
+      "readout": {
+        "bpm": 136.85,
+        "mode": "major",
+        "instruments": [
+          "drums",
+          "bass",
+          "synthesizer"
+        ],
+        "moods": [
+          "happy",
+          "energetic",
+          "love"
+        ]
+      },
+      "heard": [],
+      "built_as": "SG-04",
+      "nearest5": [
+        "SG-15",
+        "SG-13",
+        "RO-07",
+        "SG-14",
+        "RO-05"
+      ]
+    },
+    {
+      "id": "HK-13",
+      "region": "HK",
+      "file": "audio/HK-13.mp3",
+      "duration_s": 131.86,
+      "title": "Gaai Dou Laam",
+      "artist": "Yau Ma Tei Collective",
+      "mirrors_rank": 2,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        112
+      ],
+      "stage1_seed": 111,
+      "lufs": -14.1,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Cantopop chart instrumental, with a reggae and hip-hop crossover current, 102 BPM, major key, skanking reggae guitar and organ touch, warm rounded bass, punchy programmed kit, Cantopop synth strings, laid-back groove into a glossy pop lift, electric guitar, a prominent kit and bass well forward carrying the arrangement, romantic, tender and energetic",
+      "readout": {
+        "bpm": 101.51,
+        "mode": "major",
+        "instruments": [
+          "electricguitar",
+          "drums",
+          "bass"
+        ],
+        "moods": [
+          "love",
+          "ballad",
+          "energetic"
+        ]
+      },
+      "heard": [],
+      "built_as": "HK-01",
+      "nearest5": [
+        "HK-15",
+        "HK-14",
+        "GB-05",
+        "FI-09",
+        "GB-12"
+      ]
+    },
+    {
+      "id": "HK-14",
+      "region": "HK",
+      "file": "audio/HK-14.mp3",
+      "duration_s": 126.72,
+      "title": "Gaai Dou Yat Tau",
+      "artist": "Wan Chai Ye Circuit",
+      "mirrors_rank": 3,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        212
+      ],
+      "stage1_seed": 211,
+      "lufs": -14.2,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Cantopop chart instrumental, with a reggae and hip-hop crossover current, 102 BPM, major key, skanking reggae guitar and organ touch, warm rounded bass, punchy programmed kit, Cantopop synth strings, laid-back groove into a glossy pop lift, electric guitar, a prominent kit and bass well forward carrying the arrangement, romantic, tender and energetic",
+      "readout": {
+        "bpm": 101.51,
+        "mode": "major",
+        "instruments": [
+          "electricguitar",
+          "drums",
+          "bass"
+        ],
+        "moods": [
+          "love",
+          "ballad",
+          "energetic"
+        ]
+      },
+      "heard": [],
+      "built_as": "HK-02",
+      "nearest5": [
+        "HK-15",
+        "HK-13",
+        "HK-16",
+        "ET-10",
+        "ZW-12"
+      ]
+    },
+    {
+      "id": "HK-15",
+      "region": "HK",
+      "file": "audio/HK-15.mp3",
+      "duration_s": 116.6,
+      "title": "Gaai Dou Heung Gong",
+      "artist": "Sheung Wan Society",
+      "mirrors_rank": 4,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        412
+      ],
+      "stage1_seed": 411,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Cantopop chart instrumental, with a reggae and hip-hop crossover current, 102 BPM, major key, skanking reggae guitar and organ touch, warm rounded bass, punchy programmed kit, Cantopop synth strings, laid-back groove into a glossy pop lift, electric guitar, a prominent kit and bass well forward carrying the arrangement, romantic, tender and energetic",
+      "readout": {
+        "bpm": 101.51,
+        "mode": "major",
+        "instruments": [
+          "electricguitar",
+          "drums",
+          "bass"
+        ],
+        "moods": [
+          "love",
+          "ballad",
+          "energetic"
+        ]
+      },
+      "heard": [],
+      "built_as": "HK-03",
+      "nearest5": [
+        "HK-14",
+        "HK-13",
+        "TZ-04",
+        "ET-10",
+        "ZW-12"
+      ]
+    },
+    {
+      "id": "HK-16",
+      "region": "HK",
+      "file": "audio/HK-16.mp3",
+      "duration_s": 127.92,
+      "title": "Gaai Dou Bun Ye",
+      "artist": "Yau Ma Tei Trio",
+      "mirrors_rank": 5,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        312
+      ],
+      "stage1_seed": 311,
+      "lufs": -14.2,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Cantopop chart instrumental, with a reggae and hip-hop crossover current, 102 BPM, major key, skanking reggae guitar and organ touch, warm rounded bass, punchy programmed kit, Cantopop synth strings, laid-back groove into a glossy pop lift, electric guitar, a prominent kit and bass well forward carrying the arrangement, romantic, tender and energetic",
+      "readout": {
+        "bpm": 101.51,
+        "mode": "major",
+        "instruments": [
+          "electricguitar",
+          "drums",
+          "bass"
+        ],
+        "moods": [
+          "love",
+          "ballad",
+          "energetic"
+        ]
+      },
+      "heard": [],
+      "built_as": "HK-04",
+      "nearest5": [
+        "HK-11",
+        "HK-14",
+        "HK-13",
+        "HK-04",
+        "HK-07"
+      ]
+    },
+    {
+      "id": "DO-13",
+      "region": "DO",
+      "file": "audio/DO-13.mp3",
+      "duration_s": 133.26,
+      "title": "Noche por Malecon",
+      "artist": "Zona Colonial Choir",
+      "mirrors_rank": 1,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        212
+      ],
+      "stage1_seed": 211,
+      "lufs": -14.2,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Dominican chart instrumental, dembow-rooted with an underground-rap and Latin-tropical crossover current, 146 BPM, major key, dembow drum pattern, deep sub bass, bright synth stabs, tropical percussion accents, driving uptempo dembow groove, glossy modern mix, bass well forward, a prominent kit and synth-led textures carrying the arrangement, deep, romantic and joyful",
+      "readout": {
+        "bpm": 146.31,
+        "mode": "major",
+        "instruments": [
+          "bass",
+          "drums",
+          "synthesizer"
+        ],
+        "moods": [
+          "deep",
+          "love",
+          "happy"
+        ]
+      },
+      "heard": [],
+      "built_as": "DO-01",
+      "nearest5": [
+        "CI-05",
+        "FR-06",
+        "DO-16",
+        "GH-05",
+        "GH-06"
+      ]
+    },
+    {
+      "id": "DO-14",
+      "region": "DO",
+      "file": "audio/DO-14.mp3",
+      "duration_s": 118.36,
+      "title": "Calle de Dembow",
+      "artist": "Zona Colonial Band",
+      "mirrors_rank": 2,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        412
+      ],
+      "stage1_seed": 411,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Dominican chart instrumental, dembow-rooted with an underground-rap and Latin-tropical crossover current, 146 BPM, major key, dembow drum pattern, deep sub bass, bright synth stabs, tropical percussion accents, driving uptempo dembow groove, glossy modern mix, bass well forward, a prominent kit and synth-led textures carrying the arrangement, deep, romantic and joyful",
+      "readout": {
+        "bpm": 146.31,
+        "mode": "major",
+        "instruments": [
+          "bass",
+          "drums",
+          "synthesizer"
+        ],
+        "moods": [
+          "deep",
+          "love",
+          "happy"
+        ]
+      },
+      "heard": [],
+      "built_as": "DO-02",
+      "nearest5": [
+        "INIXC-05",
+        "DO-15",
+        "ZW-01",
+        "INMAA-05",
+        "CI-04"
+      ]
+    },
+    {
+      "id": "DO-15",
+      "region": "DO",
+      "file": "audio/DO-15.mp3",
+      "duration_s": 132.88,
+      "title": "Noche por Barrio",
+      "artist": "Gazcue Cassette",
+      "mirrors_rank": 3,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        312
+      ],
+      "stage1_seed": 311,
+      "lufs": -14.1,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Dominican chart instrumental, dembow-rooted with an underground-rap and Latin-tropical crossover current, 146 BPM, major key, dembow drum pattern, deep sub bass, bright synth stabs, tropical percussion accents, driving uptempo dembow groove, glossy modern mix, bass well forward, a prominent kit and synth-led textures carrying the arrangement, deep, romantic and joyful",
+      "readout": {
+        "bpm": 146.31,
+        "mode": "major",
+        "instruments": [
+          "bass",
+          "drums",
+          "synthesizer"
+        ],
+        "moods": [
+          "deep",
+          "love",
+          "happy"
+        ]
+      },
+      "heard": [],
+      "built_as": "DO-03",
+      "nearest5": [
+        "DO-14",
+        "GH-10",
+        "CM-01",
+        "INIXC-05",
+        "CI-08"
+      ]
+    },
+    {
+      "id": "DO-16",
+      "region": "DO",
+      "file": "audio/DO-16.mp3",
+      "duration_s": 130.58,
+      "title": "Perreo en Sol",
+      "artist": "Zona Colonial Rooftop Crew",
+      "mirrors_rank": 4,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        612
+      ],
+      "stage1_seed": 611,
+      "lufs": -14.1,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Dominican chart instrumental, dembow-rooted with an underground-rap and Latin-tropical crossover current, 146 BPM, major key, dembow drum pattern, deep sub bass, bright synth stabs, tropical percussion accents, driving uptempo dembow groove, glossy modern mix, bass well forward, a prominent kit and synth-led textures carrying the arrangement, deep, romantic and joyful",
+      "readout": {
+        "bpm": 146.31,
+        "mode": "major",
+        "instruments": [
+          "bass",
+          "drums",
+          "synthesizer"
+        ],
+        "moods": [
+          "deep",
+          "love",
+          "happy"
+        ]
+      },
+      "heard": [],
+      "built_as": "DO-04",
+      "nearest5": [
+        "CI-06",
+        "CI-07",
+        "FR-06",
+        "GH-06",
+        "CI-05"
+      ]
+    },
+    {
+      "id": "CA-09",
+      "region": "CA",
+      "file": "audio/CA-09.mp3",
+      "duration_s": 128.2,
+      "title": "Night on the 6",
+      "artist": "Junction Lamplight",
+      "mirrors_rank": 1,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        212
+      ],
+      "stage1_seed": 211,
+      "lufs": -14.1,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Global chart-pop instrumental, K-pop-adjacent, for a Toronto own-hits chart with no distinct Canadian scene, 130 BPM, major key, crisp programmed kit, deep synth bass, bright synth hooks, layered vocal-chop textures, glossy uptempo global-pop lift, radio-bright mix, synth-led textures, electric guitar and a prominent kit carrying the arrangement, joyful, melodic and energetic",
+      "readout": {
+        "bpm": 129.84,
+        "mode": "major",
+        "instruments": [
+          "synthesizer",
+          "electricguitar",
+          "drums"
+        ],
+        "moods": [
+          "happy",
+          "melodic",
+          "energetic"
+        ]
+      },
+      "heard": [],
+      "built_as": "CA-01",
+      "nearest5": [
+        "SN-02",
+        "CA-12",
+        "CA-10",
+        "DO-10",
+        "IT-08"
+      ]
+    },
+    {
+      "id": "CA-10",
+      "region": "CA",
+      "file": "audio/CA-10.mp3",
+      "duration_s": 116.76,
+      "title": "Dancing on Midnight",
+      "artist": "Leslieville Circuit",
+      "mirrors_rank": 3,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        512
+      ],
+      "stage1_seed": 511,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Global chart-pop instrumental, K-pop-adjacent, for a Toronto own-hits chart with no distinct Canadian scene, 130 BPM, major key, crisp programmed kit, deep synth bass, bright synth hooks, layered vocal-chop textures, glossy uptempo global-pop lift, radio-bright mix, synth-led textures, electric guitar and a prominent kit carrying the arrangement, joyful, melodic and energetic",
+      "readout": {
+        "bpm": 129.84,
+        "mode": "major",
+        "instruments": [
+          "synthesizer",
+          "electricguitar",
+          "drums"
+        ],
+        "moods": [
+          "happy",
+          "melodic",
+          "energetic"
+        ]
+      },
+      "heard": [],
+      "built_as": "CA-02",
+      "nearest5": [
+        "NZ-02",
+        "IT-12",
+        "CA-09",
+        "IT-08",
+        "CO-02"
+      ]
+    },
+    {
+      "id": "CA-11",
+      "region": "CA",
+      "file": "audio/CA-11.mp3",
+      "duration_s": 129.5,
+      "title": "Heart of Midnight",
+      "artist": "Riverdale Union",
+      "mirrors_rank": 4,
+      "mirrors_cities": 1,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        112
+      ],
+      "stage1_seed": 111,
+      "lufs": -14.1,
+      "recipe": "grow+intro",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Global chart-pop instrumental, K-pop-adjacent, for a Toronto own-hits chart with no distinct Canadian scene, 130 BPM, major key, crisp programmed kit, deep synth bass, bright synth hooks, layered vocal-chop textures, glossy uptempo global-pop lift, radio-bright mix, synth-led textures, electric guitar and a prominent kit carrying the arrangement, joyful, melodic and energetic",
+      "readout": {
+        "bpm": 129.84,
+        "mode": "major",
+        "instruments": [
+          "synthesizer",
+          "electricguitar",
+          "drums"
+        ],
+        "moods": [
+          "happy",
+          "melodic",
+          "energetic"
+        ]
+      },
+      "heard": [],
+      "built_as": "CA-03",
+      "nearest5": [
+        "VN-01",
+        "TW-15",
+        "TW-16",
+        "VN-03",
+        "VN-04"
+      ]
+    },
+    {
+      "id": "CA-12",
+      "region": "CA",
+      "file": "audio/CA-12.mp3",
+      "duration_s": 115.86,
+      "title": "Down the Sunrise",
+      "artist": "Queen West Trio",
+      "mirrors_rank": 2,
+      "mirrors_cities": 14,
+      "seed_source": "synthetic",
+      "vibe": 0.42,
+      "chunks": 1,
+      "seeds": [
+        312
+      ],
+      "stage1_seed": 311,
+      "lufs": -14.2,
+      "recipe": "grow",
+      "version": "v6-measured",
+      "chart_week": "2026-11-30",
+      "sa3_prompt": "Global chart-pop instrumental, K-pop-adjacent, for a Toronto own-hits chart with no distinct Canadian scene, 130 BPM, major key, crisp programmed kit, deep synth bass, bright synth hooks, layered vocal-chop textures, glossy uptempo global-pop lift, radio-bright mix, synth-led textures, electric guitar and a prominent kit carrying the arrangement, joyful, melodic and energetic",
+      "readout": {
+        "bpm": 129.84,
+        "mode": "major",
+        "instruments": [
+          "synthesizer",
+          "electricguitar",
+          "drums"
+        ],
+        "moods": [
+          "happy",
+          "melodic",
+          "energetic"
+        ]
+      },
+      "heard": [],
+      "built_as": "CA-04",
+      "nearest5": [
+        "ID-01",
+        "ID-03",
+        "AU-01",
+        "CA-11",
+        "KR-06"
       ]
     }
   ],
